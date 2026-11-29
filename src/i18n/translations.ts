@@ -327,6 +327,34 @@ export const translations = {
       titlePageSuffix: ' — page {page} of {total}',
       items: [
         {
+          date: '2026-11-28',
+          tag: 'Technology',
+          title: 'Draft would cut free validator traffic to about $10 a month',
+          body: 'CantonNews (November 28, 2026): Developer Simon Meier proposes replacing today’s free validator traffic refill—with illustrative full-use value up to roughly $26,000 per 30-day month at $60/MB—with about $10.40 of capacity sized for background operations. The draft sets a 200 KB burst every 20 minutes; at the assumed price that caps near $864/day ($25,920/month) for a validator that exhausts each refill. Meier estimates roughly 174 KB per validator per month for upgrades and housekeeping while treating protocol-required messages as free but rate-limited; MainNet operators could still buy onboarding traffic, and test networks would get Foundation faucets. The November filing is discussion-stage only—no live allowance change date.',
+          url: 'https://cantonnews.org/canton-draft-would-cut-free-validator-traffic-to-about-10-a-month',
+        },
+        {
+          date: '2026-11-28',
+          tag: 'Institutions',
+          title: 'Canton Strategic Holdings 1.96 million CC reward goes to Super Validator vote',
+          body: 'CantonNews (November 28, 2026): Super Validators are voting on minting 1,963,044.3668 CC for Canton Strategic Holdings after the company delivered a webinar and report under its CIP-0102 Super Validator agreement—ballot due November 30 at 16:50 UTC. The committee notice credits those deliverables with another 0.5 reward-weight unit, lifting released weight to 1.5 of the four-unit maximum (2.5 remain). MPCH and PixelPlex confirmed the coin math; five committee members backed sending it to a network vote. The November 23 MainNet notice schedules a December 1 16:51 UTC effective time if passed and a December 3 16:51 UTC minting window—the vote and recommendation precede payment.',
+          url: 'https://cantonnews.org/canton-strategic-holdings-reward-of-1-96-million-cc-goes-to-a-vote',
+        },
+        {
+          date: '2026-11-28',
+          tag: 'Technology',
+          title: 'Foundation adds fifth security audit scope and December 10 quote deadline',
+          body: 'CantonNews (November 28, 2026): The Canton Foundation’s November 25 grants notice adds the Sequencer Public API as a fifth independent audit assignment alongside the four scopes announced November 24, with quotes due December 10, 2026. Firms may bid on one or several of ISS/BFT Orderer, Logical Synchronizer Migration, Crypto API, Sequencer Public API, and grouped Ledger plus JSON APIs—orderer messaging and its public participant interface are separate scopes within an 11-area programme. Applicants request confidential scope documents, then submit effort, team, availability, timeline, retest pricing, sample reports, and conflicts; the Security Subcommittee selects auditors with Digital Asset and other core contributors.',
+          url: 'https://cantonnews.org/canton-foundation-adds-fifth-security-audit-and-sets-december-10-quote-deadline',
+        },
+        {
+          date: '2026-11-28',
+          tag: 'Ecosystem',
+          title: 'Roundup: BETH on Cantex, Ekiden wallet, Canton 3.7.5 and validator approvals',
+          body: 'CantonNews (November 28, 2026): BitSafe’s ether-backed BETH trades against CC on Cantex in a confirmed CC/BETH pool after an earlier Temple listing; Canton Venues put Cantex’s rolling 24-hour volume at $1.5 million on November 26 across markets. Ekiden promoted its Chrome wallet with built-in perpetual futures and reported delivery-versus-payment status after applying for settlement recognition. The Hub floated a portable account standard plus a 1.2 million CC funding ask so users can recover the same Canton account across compatible wallets—both remain proposals. Digital Asset shipped Canton 3.7.5 for synchronizer-upgrade reliability and active-contract copying; Blockdaemon finished November 25 MainNet/TestNet validator upgrades on Splice 0.10.1/0.10.2. A seven-name validator approval notice lists Kiwoom Securities, CSDBR and Ironlight among others—MainNet still needs allocation—and BitSafe applied for Featured Asset status for BBNB, distinct from BETH.',
+          url: 'https://cantonnews.org/canton-roundup-beth-trades-on-cantex-ekiden-highlights-its-wallet-and-canton-3-7-5-ships',
+        },
+        {
           date: '2026-11-27',
           tag: 'Institutions',
           title: 'ABN AMRO Clearing, Deloitte and IBM join ten Canton validator applicants',
@@ -5640,6 +5668,10 @@ export const translations = {
       paginationNext: '下一页',
       titlePageSuffix: ' — 第 {page} / {total} 页',
       items: [
+        { date: '2026-11-28', tag: '技术', title: '草案拟将验证者免费流量额度降至约每月 10 美元', body: 'CantonNews（2026-11-28）：开发者 Simon Meier 提议以约每月 10.40 美元等值容量取代现行免费验证者流量补充——在 60 美元/MB 假设下，若每次补充均用尽，全额使用 illustrative 价值可达约 2.6 万美元/30 天，新方案按后台运维需求测算。草案设每 20 分钟 200 KB 补充；在该价格下若每次都用尽，单日上限约 864 美元（月约 2.592 万美元）。Meier 估算每月约 174 KB 用于升级与日常维护，并将协议必需消息列为免费但限速；MainNet 运营方仍可购买 onboarding 流量，测试网拟设 Foundation 水龙头。11 月文稿仅为讨论阶段——未公布 MainNet 额度变更日期。', url: 'https://cantonnews.org/canton-draft-would-cut-free-validator-traffic-to-about-10-a-month' },
+        { date: '2026-11-28', tag: '机构', title: 'Canton Strategic Holdings 196 万 CC 奖励提交 Super Validator 表决', body: 'CantonNews（2026-11-28）：Super Validator 正就按 CIP-0102 Super Validator 协议向 Canton Strategic Holdings 铸造 1,963,044.3668 CC 表决——公司在完成一场网络研讨会及报告后进入投票，选票 11 月 30 日 16:50 UTC 截止。委员会通告称上述交付再释放 0.5 单位奖励权重，已释出权重升至四套上限中的 1.5（尚余 2.5）。MPCH 与 PixelPlex 已核对铸币计算；五名委员会成员支持交由全网投票。11 月 23 日 MainNet 通告列若通过则 12 月 1 日 16:51 UTC 生效、12 月 3 日 16:51 UTC 前完成铸造——投票与委员会建议均早于付款步骤。', url: 'https://cantonnews.org/canton-strategic-holdings-reward-of-1-96-million-cc-goes-to-a-vote' },
+        { date: '2026-11-28', tag: '技术', title: 'Foundation 新增第五项安全审计范围并定 12 月 10 日报价截止', body: 'CantonNews（2026-11-28）：Canton Foundation 11 月 25 日资助通告在 11 月 24 日公布的四项独立审计之外，将 Sequencer Public API 增为第五项征集范围，报价截止 2026 年 12 月 10 日。机构可单独或组合投标 ISS/BFT Orderer、Logical Synchronizer Migration、Crypto API、Sequencer Public API，以及合并的 Ledger 与 JSON API——排序组件与其面向参与者的公开接口在 11 项安全计划中分设范围。申请方索取保密范围文件后提交工作量、团队、档期、复测报价、样例报告与利益冲突；Security 子委员会会同 Digital Asset 等核心贡献方遴选审计方。', url: 'https://cantonnews.org/canton-foundation-adds-fifth-security-audit-and-sets-december-10-quote-deadline' },
+        { date: '2026-11-28', tag: '生态', title: '周报：Cantex 上线 BETH、Ekiden 钱包、Canton 3.7.5 与验证者批复', body: 'CantonNews（2026-11-28）：BitSafe 以太背书 BETH 在 Temple 挂牌后于 Cantex 与 CC 成交，官方确认 CC/BETH 池；Canton Venues 称 11 月 26 日 Cantex 滚动 24 小时全市场成交额约 150 万美元。Ekiden 推介内置永续的 Chrome 钱包，并在申请结算认定后报告已达 DvP 状态。The Hub 提出可移植账户标准及 120 万 CC 资助请求，便于在兼容钱包间恢复同一 Canton 账户——二者均为提案阶段。Digital Asset 发布 Canton 3.7.5，改进同步器升级与活跃合约复制可靠性；Blockdaemon 完成 11 月 25 日 MainNet/TestNet 验证者升级（Splice 0.10.1/0.10.2）。七方验证者批准通告含 Kiwoom Securities、CSDBR、Ironlight 等——MainNet 仍须配额；BitSafe 另为 BBNB 申请 Featured Asset 地位，与 BETH 产品区分。', url: 'https://cantonnews.org/canton-roundup-beth-trades-on-cantex-ekiden-highlights-its-wallet-and-canton-3-7-5-ships' },
         { date: '2026-11-27', tag: '机构', title: 'ABN AMRO Clearing、Deloitte 与 IBM 等十家申请 Canton 验证者运营资格', body: 'CantonNews（2026-11-27）：ABN AMRO Clearing Bank N.V.、Deloitte Consulting Services LLP 与 IBM Digital Assets 等十家机构进入 Canton 最新验证者运营方申请通告——参与方可在 12 月 2 日前提出异议或申请讨论，未提出则按流程视为默许。ABN AMRO Clearing 称覆盖 150 余家交易场所的清算执行，拟借运营私有账本节点经验将机构客户接入 Canton 市场基础设施。Deloitte 申请专用 TestNet 验证者，在 Fireblocks 沙箱内为客户证券发行原型测试并沉淀企业系统集成经验。IBM Digital Assets 描述 TestNet 集成测试、产品开发与客户概念验证，目标将 Canton 连接至 IBM Digital Asset Haven。同批尚有 3ERA、Corrente Labs、Glafka Capital（DIFC）、Greenfield Capital Labs、Lavora Network、Pro Delegators 与 VALIDARIOS；批准仅为入驻路径，MainNet 部署仍须 Foundation 单独分配配额。', url: 'https://cantonnews.org/abn-amro-clearing-deloitte-and-ibm-join-ten-canton-validator-applicants' },
         { date: '2026-11-27', tag: '生态', title: 'Supanova 在发射台增加社区接管与持有者空投', body: 'CantonNews（2026-11-27）：Supanova 在原始 memecoin 创作者分成之外开放两条奖励路径。社区接管允许接管方认领创作者分成——11 月 25 日通告称其为代币交易费的 70%（例如 10 CC 手续费中 7 CC）。持有者空投于 11 月 26 日上线，QUADRILLIONS 为首个示例；发放取决于创作者选择，无固定周期或单人金额。接管改变未来手续费归属；空投可将创作者收入分给持有者，且可不伴随控制权变更——Supanova 未称 QUADRILLIONS 已被接管。分成仅在产生交易费时出现；适用 memecoin 流动性与波动风险披露。', url: 'https://cantonnews.org/supanova-adds-community-takeovers-and-airdrops-for-token-holders' },
         { date: '2026-11-27', tag: '机构', title: 'CapConnect+ MainNet 表决拟将托管节点铸造权重由 61 提至 66', body: 'CantonNews（2026-11-27）：Super Validator 正在表决 MainNet 配置变更，拟将 MPC-Holding-Inc 托管的 CapConnect+ 相关铸造权重由 61 单位升至 66——同通告另列 DevNet 与 TestNet 投票。提案落实 CIP-0131 已批准的权重空间（最高 5 点挂钩 CapConnect+ 交付物），本身不证明五点均已赚取或已铸币；61/66 为托管节点总权重，含非 CapConnect+ 部分。里程碑含六个月内首次生产 DvP 结算、九个月内两家美国商业票据市场参与者投产，以及九/十二/十八个月内 Canton 结算累计发行达 10 亿、50 亿、100 亿美元（上两档另需 120、200 次结算事件）。投票定于 12 月 1 日 11:21 UTC 截止，通过则 12 月 2 日生效。', url: 'https://cantonnews.org/capconnect-weight-goes-to-a-mainnet-vote-under-canton-s-approved-validator-plan' },
