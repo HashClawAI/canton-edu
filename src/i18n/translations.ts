@@ -327,6 +327,34 @@ export const translations = {
       titlePageSuffix: ' — page {page} of {total}',
       items: [
         {
+          date: '2026-11-30',
+          tag: 'Markets',
+          title: 'LayerZero opens Canton Coin bridge to BNB Smart Chain',
+          body: 'CantonNews (November 30, 2026): Canton Coin holders can move native CC to BNB Smart Chain through Stargate—the only bridge interface LayerZero named in its November 25 announcement—with the bridged token described as one-for-one backed by native CC and tradable on PancakeSwap. LayerZero Labs administers bridged CC on BSC alongside Solana and HyperEVM per Canton Network’s own notice. The route brings CC exposure to BSC traders separately from BNB-backed assets issued on Canton; neither announcement cites launch balances, user counts or first-day volume.',
+          url: 'https://cantonnews.org/layerzero-opens-canton-coin-bridge-to-bnb-smart-chain',
+        },
+        {
+          date: '2026-11-30',
+          tag: 'Markets',
+          title: 'Cantex introduces Float gateway for swaps between Canton and other chains',
+          body: 'CantonNews (November 30, 2026): Cantex’s November 26 announcement introduces Float as an on-ramp to CC and other Canton-native assets listed on its venue, citing more than 2,000 multichain assets reachable from other chains and the reverse path for traders starting on Canton. The gateway follows Float’s earlier Featured App application—three exchange partners, best-quote routing, party-ID orders, and a first real MainNet customer order dated September 7 with Slay Money as the first embedded partner. Cantex identifies the trading venue but publishes no gateway volume figure; wallet teams integrate via Float’s documented iframe or API.',
+          url: 'https://cantonnews.org/cantex-introduces-float-gateway-for-swaps-between-canton-and-other-chains',
+        },
+        {
+          date: '2026-11-30',
+          tag: 'Tokenization',
+          title: 'S01 seeks Featured Asset status for st0x on Canton',
+          body: 'CantonNews (November 30, 2026): S01 filed November 23 for Featured Asset status for st0x—tokenized shares, ETFs and commodity trusts already issued on Base—with C8 as validator host and C8 Registry as the proposed Canton issuance path. The application names S01 Issuer GmbH as legal issuer, describes Liechtenstein FMA–approved EU base-prospectus debt instruments with a contractual exchange right for segregated underlying shares held by a regulated broker, and cites the registry for recording transfers and settlements across independent wallets and venues. The filing establishes what S01 is seeking, not a Canton trading start date.',
+          url: 'https://cantonnews.org/s01-seeks-featured-asset-status-for-st0x-on-canton',
+        },
+        {
+          date: '2026-11-30',
+          tag: 'Technology',
+          title: 'Canton approves paymaster model for dedicated synchronizer traffic burns',
+          body: 'CantonNews (November 30, 2026): Super Validator node owners approved CIP-0132 on November 24—ten votes in favour, three non-votes—as the first technical Universal Burn phase for dedicated synchronizers. Operators report traffic in ten-minute intervals; a designated paymaster calculates owed CC from those reports, burns on the Global Synchronizer, and records activity for rewards—with discounts or delayed settlement schedules allowed off-ledger in phase one. The vote advances the model CantonNews covered when voting opened; it sets rules without announcing the first production burn date or volume. Cumberland’s favourable vote asked how Featured App guidance should work with less SV visibility on dedicated synchronizers.',
+          url: 'https://cantonnews.org/canton-approves-paymaster-model-for-burning-cc-on-dedicated-synchronizer-traffic',
+        },
+        {
           date: '2026-11-28',
           tag: 'Technology',
           title: 'Draft would cut free validator traffic to about $10 a month',
@@ -5668,6 +5696,10 @@ export const translations = {
       paginationNext: '下一页',
       titlePageSuffix: ' — 第 {page} / {total} 页',
       items: [
+        { date: '2026-11-30', tag: '市场', title: 'LayerZero 开通 Canton Coin 至 BNB Smart Chain 桥接', body: 'CantonNews（2026-11-30）：据 11 月 25 日公告，持有者可通过 LayerZero 指名的唯一桥接界面 Stargate 将原生 CC 转至 BNB Smart Chain，桥接代币宣称与原生 CC 1:1 背书，并可在 PancakeSwap 交易。Canton Network 通告称 LayerZero Labs 与 Solana、HyperEVM 一并管理 BSC 上桥接 CC。该路线为 BSC 交易者提供 CC 敞口，与在 Canton 上发行的 BNB 背书资产为不同市场；公告均未给出上线余额、用户数或首日成交量。', url: 'https://cantonnews.org/layerzero-opens-canton-coin-bridge-to-bnb-smart-chain' },
+        { date: '2026-11-30', tag: '市场', title: 'Cantex 推出 Float 网关，连接 Canton 与其他链资产互换', body: 'CantonNews（2026-11-30）：Cantex 11 月 26 日通告将 Float 作为接入其在 Canton 所列 CC 及其他原生资产的通道，称可从其他 2000+ 多链资产换入，亦支持从 Canton 侧换出。网关承接 Float 早前 Featured App 申请——三家 exchange 伙伴、择优报价、party ID 订单，9 月 7 日 MainNet 首笔真实客户订单，Slay Money 为首个嵌入式合作方。Cantex 明确交易场所但未公布网关成交量；钱包团队可通过 Float 文档中的 iframe 或 API 集成。', url: 'https://cantonnews.org/cantex-introduces-float-gateway-for-swaps-between-canton-and-other-chains' },
+        { date: '2026-11-30', tag: '代币化', title: 'S01 为 Canton 上 st0x 申请 Featured Asset 地位', body: 'CantonNews（2026-11-30）：S01 于 11 月 23 日为 st0x（已在 Base 发行的代币化股票、ETF 与商品信托）申请 Featured Asset 地位，C8 为验证者托管方，拟经 C8 Registry 扩展至 Canton 发行。申请载明 S01 Issuer GmbH 为法定发行人，代币为列支敦士登 FMA 批准的 EU 基础招股书项下债务工具，持有人享有以受监管券商隔离托管的底层股票换领的合约权利，并拟借 registry 记录跨独立钱包与场所的转账与结算。文件说明诉求，未给出 Canton 交易启动日期。', url: 'https://cantonnews.org/s01-seeks-featured-asset-status-for-st0x-on-canton' },
+        { date: '2026-11-30', tag: '技术', title: 'Canton 批准专用同步器流量的 paymaster 燃烧模型', body: 'CantonNews（2026-11-30）：Super Validator 节点主于 11 月 24 日通过 CIP-0132——赞成十票、未投票三票——作为专用同步器 Universal Burn 的首个技术阶段。运营方按十分钟区间上报流量；指定 paymaster 据报告计算应付 CC，在 Global Synchronizer 燃烧并记录可计奖励活动，一阶段允许链外折扣或延迟结算安排。表决落实投票开启时 CantonNews 已报道的模型，确立规则但未公布首次生产燃烧日期或规模。Cumberland 赞成票询问在专用同步器上对 SV 可见度更低时 Featured App 指引应如何适用。', url: 'https://cantonnews.org/canton-approves-paymaster-model-for-burning-cc-on-dedicated-synchronizer-traffic' },
         { date: '2026-11-28', tag: '技术', title: '草案拟将验证者免费流量额度降至约每月 10 美元', body: 'CantonNews（2026-11-28）：开发者 Simon Meier 提议以约每月 10.40 美元等值容量取代现行免费验证者流量补充——在 60 美元/MB 假设下，若每次补充均用尽，全额使用 illustrative 价值可达约 2.6 万美元/30 天，新方案按后台运维需求测算。草案设每 20 分钟 200 KB 补充；在该价格下若每次都用尽，单日上限约 864 美元（月约 2.592 万美元）。Meier 估算每月约 174 KB 用于升级与日常维护，并将协议必需消息列为免费但限速；MainNet 运营方仍可购买 onboarding 流量，测试网拟设 Foundation 水龙头。11 月文稿仅为讨论阶段——未公布 MainNet 额度变更日期。', url: 'https://cantonnews.org/canton-draft-would-cut-free-validator-traffic-to-about-10-a-month' },
         { date: '2026-11-28', tag: '机构', title: 'Canton Strategic Holdings 196 万 CC 奖励提交 Super Validator 表决', body: 'CantonNews（2026-11-28）：Super Validator 正就按 CIP-0102 Super Validator 协议向 Canton Strategic Holdings 铸造 1,963,044.3668 CC 表决——公司在完成一场网络研讨会及报告后进入投票，选票 11 月 30 日 16:50 UTC 截止。委员会通告称上述交付再释放 0.5 单位奖励权重，已释出权重升至四套上限中的 1.5（尚余 2.5）。MPCH 与 PixelPlex 已核对铸币计算；五名委员会成员支持交由全网投票。11 月 23 日 MainNet 通告列若通过则 12 月 1 日 16:51 UTC 生效、12 月 3 日 16:51 UTC 前完成铸造——投票与委员会建议均早于付款步骤。', url: 'https://cantonnews.org/canton-strategic-holdings-reward-of-1-96-million-cc-goes-to-a-vote' },
         { date: '2026-11-28', tag: '技术', title: 'Foundation 新增第五项安全审计范围并定 12 月 10 日报价截止', body: 'CantonNews（2026-11-28）：Canton Foundation 11 月 25 日资助通告在 11 月 24 日公布的四项独立审计之外，将 Sequencer Public API 增为第五项征集范围，报价截止 2026 年 12 月 10 日。机构可单独或组合投标 ISS/BFT Orderer、Logical Synchronizer Migration、Crypto API、Sequencer Public API，以及合并的 Ledger 与 JSON API——排序组件与其面向参与者的公开接口在 11 项安全计划中分设范围。申请方索取保密范围文件后提交工作量、团队、档期、复测报价、样例报告与利益冲突；Security 子委员会会同 Digital Asset 等核心贡献方遴选审计方。', url: 'https://cantonnews.org/canton-foundation-adds-fifth-security-audit-and-sets-december-10-quote-deadline' },
