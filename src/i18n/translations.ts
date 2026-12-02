@@ -327,6 +327,27 @@ export const translations = {
       titlePageSuffix: ' — page {page} of {total}',
       items: [
         {
+          date: '2026-12-01',
+          tag: 'Ecosystem',
+          title: 'Cashen passes 600 million CC locked through its marketplace',
+          body: 'CantonNews (December 1, 2026): Cashen reports more than 600 million CC now locked through its marketplace—up from 500 million on October 13, adding 100 million CC in seven weeks. Featured Apps and Super Validators source locking under CIP-0116 and CIP-0105 through paid holder deals instead of self-locking; supplying holders keep custody and earn for the term. Cashen’s own milestones run from 215 million at end-June through 266 million in mid-July, 330 million on September 8, and treats the October and December totals as floors marked with a plus sign.',
+          url: 'https://cantonnews.org/cashen-passes-600-million-canton-coin-locked-through-its-marketplace',
+        },
+        {
+          date: '2026-12-01',
+          tag: 'Institutions',
+          title: 'Noves introduces Subledger for Canton finance-team period close',
+          body: 'CantonNews (December 1, 2026): Noves launched Noves Subledger to finish financial close on Canton in the same product where teams reconciled rewards, fees, payments and transfers in the Noves Data Platform—previously using separate tools for journal approval and sign-off. The sheet outlines reconciled balances, cost-basis treatment, chart-of-accounts journal export into existing GL systems, and locked close packages with audit evidence. It cites Obsidian Systems reconciling 50 million underlying Canton transactions on the Data Platform for a 2025 close but publishes no Subledger customer count; the announcement does not reference Noves’s separate November 11 Development Fund request for open-source subledger software.',
+          url: 'https://cantonnews.org/noves-introduces-subledger-to-take-canton-finance-teams-through-period-close',
+        },
+        {
+          date: '2026-12-01',
+          tag: 'Institutions',
+          title: 'DTCC tokenization service now covers more than 50 assets',
+          body: 'CantonNews (December 1, 2026): DTCC digital-assets head Thomas Sullivan told Markets Media on November 27 that DTC’s Tokenization Service now spans more than 50 assets, up from 34 securities at the October 28 launch and 25 names in an earlier preview. Sullivan gave one figure for the whole service across Canton and private Besu connections—no per-network asset split or trading volume. Starting from 34 at launch, “more than 50” sets a lower bound on how much the eligible list has widened since firms could use the service; holders convert DTC custody into tokenized entitlements in registered wallets and can move peer-to-peer on the same network around the clock after conversion, with conversion itself still subject to operating windows.',
+          url: 'https://cantonnews.org/dtcc-s-tokenization-service-now-covers-more-than-50-assets',
+        },
+        {
           date: '2026-11-30',
           tag: 'Markets',
           title: 'LayerZero opens Canton Coin bridge to BNB Smart Chain',
@@ -5696,6 +5717,9 @@ export const translations = {
       paginationNext: '下一页',
       titlePageSuffix: ' — 第 {page} / {total} 页',
       items: [
+        { date: '2026-12-01', tag: '生态', title: 'Cashen 锁定市场 CC 突破 6 亿', body: 'CantonNews（2026-12-01）：Cashen 称通过其锁定市场现锁仓逾 6 亿 CC——较 10 月 13 日的 5 亿在七周内增加 1 亿。Featured App 与 Super Validator 依 CIP-0116、CIP-0105 向持币人付费锁仓而非自行锁币；供币方保留托管并按期限获利。Cashen 自身里程碑自 6 月末 2.15 亿、7 月中旬 2.66 亿、9 月 8 日 3.3 亿递升，并将 10 月与 12 月数据标为带「+」的下限。', url: 'https://cantonnews.org/cashen-passes-600-million-canton-coin-locked-through-its-marketplace' },
+        { date: '2026-12-01', tag: '机构', title: 'Noves 推出 Subledger，覆盖 Canton 财务团队期末结账', body: 'CantonNews（2026-12-01）：Noves 发布 Noves Subledger，使团队在 Noves Data Platform 完成对奖励、费用、支付与转账对账后，可在同一产品内完成日记账审批与期间签核，不再依赖外部结账工具。产品说明涵盖余额对账、成本基础处理、按科目表导出至既有总账，以及锁定期末包与审计证据。文中举例 Obsidian 在 Data Platform 对 5000 万笔底层 Canton 交易完成 2025 年结账对账，但未公布 Subledger 客户数；通告未提及 Noves 11 月 11 日另案申请的开源子账本资助。', url: 'https://cantonnews.org/noves-introduces-subledger-to-take-canton-finance-teams-through-period-close' },
+        { date: '2026-12-01', tag: '机构', title: 'DTCC 代币化服务覆盖资产逾 50 种', body: 'CantonNews（2026-12-01）：DTCC 数字资产负责人 Thomas Sullivan 在 11 月 27 日 Markets Media 采访中称，DTC Tokenization Service 现覆盖逾 50 种资产，高于 10 月 28 日上线时的 34 种证券及更早预览中的 25 种。Sullivan 仅给出连接 Canton 与私有 Besu 的整体数字，未分列各网资产或交易量。若以上线时 34 种为基准，「逾 50」表明可用名单自商用后显著变宽；持有人可将 DTC 托管转为注册钱包中的代币化权益，转换完成后可在同一网络全天候点对点转移，但转换步骤仍受运营时段约束。', url: 'https://cantonnews.org/dtcc-s-tokenization-service-now-covers-more-than-50-assets' },
         { date: '2026-11-30', tag: '市场', title: 'LayerZero 开通 Canton Coin 至 BNB Smart Chain 桥接', body: 'CantonNews（2026-11-30）：据 11 月 25 日公告，持有者可通过 LayerZero 指名的唯一桥接界面 Stargate 将原生 CC 转至 BNB Smart Chain，桥接代币宣称与原生 CC 1:1 背书，并可在 PancakeSwap 交易。Canton Network 通告称 LayerZero Labs 与 Solana、HyperEVM 一并管理 BSC 上桥接 CC。该路线为 BSC 交易者提供 CC 敞口，与在 Canton 上发行的 BNB 背书资产为不同市场；公告均未给出上线余额、用户数或首日成交量。', url: 'https://cantonnews.org/layerzero-opens-canton-coin-bridge-to-bnb-smart-chain' },
         { date: '2026-11-30', tag: '市场', title: 'Cantex 推出 Float 网关，连接 Canton 与其他链资产互换', body: 'CantonNews（2026-11-30）：Cantex 11 月 26 日通告将 Float 作为接入其在 Canton 所列 CC 及其他原生资产的通道，称可从其他 2000+ 多链资产换入，亦支持从 Canton 侧换出。网关承接 Float 早前 Featured App 申请——三家 exchange 伙伴、择优报价、party ID 订单，9 月 7 日 MainNet 首笔真实客户订单，Slay Money 为首个嵌入式合作方。Cantex 明确交易场所但未公布网关成交量；钱包团队可通过 Float 文档中的 iframe 或 API 集成。', url: 'https://cantonnews.org/cantex-introduces-float-gateway-for-swaps-between-canton-and-other-chains' },
         { date: '2026-11-30', tag: '代币化', title: 'S01 为 Canton 上 st0x 申请 Featured Asset 地位', body: 'CantonNews（2026-11-30）：S01 于 11 月 23 日为 st0x（已在 Base 发行的代币化股票、ETF 与商品信托）申请 Featured Asset 地位，C8 为验证者托管方，拟经 C8 Registry 扩展至 Canton 发行。申请载明 S01 Issuer GmbH 为法定发行人，代币为列支敦士登 FMA 批准的 EU 基础招股书项下债务工具，持有人享有以受监管券商隔离托管的底层股票换领的合约权利，并拟借 registry 记录跨独立钱包与场所的转账与结算。文件说明诉求，未给出 Canton 交易启动日期。', url: 'https://cantonnews.org/s01-seeks-featured-asset-status-for-st0x-on-canton' },
