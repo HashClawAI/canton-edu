@@ -327,6 +327,27 @@ export const translations = {
       titlePageSuffix: ' — page {page} of {total}',
       items: [
         {
+          date: '2026-12-04',
+          tag: 'Technology',
+          title: 'Loop adds on-chain governance locks for Super Validators and Featured Apps',
+          body: 'CantonNews (December 4, 2026): Loop Wallet now supports CIP-0127 governance locks on Canton MainNet—create, merge, unlock, withdraw vested CC, transfer locks, and substitute coins for Super Validator and Featured App requirements directly from Send/Requests. Lock actions route as transfers to a lock-manager party with mandatory memo fields (zero amounts allowed). Unlocking moves CC into a vesting lock (defaults: 365.25 days for SV, 60 days for Featured Apps; provisional app locks vest immediately). Transfer lets a participant change custodian without waiting out vesting; substitution lets a new funder replace locked CC with accept/reject proposals expiring after 90 days. The UI builds on October 23 SV approval of on-chain locks, 9.5M CC Development Fund delivery, Splice 0.10.1 cleared November 24, and compatibility mode for wallets without dedicated lock screens—context notes Cashen passed 600M CC in marketplace locks December 1.',
+          url: 'https://cantonnews.org/loop-adds-on-chain-governance-locks-for-super-validators-and-featured-apps',
+        },
+        {
+          date: '2026-12-04',
+          tag: 'Institutions',
+          title: 'NRI and Digital Asset to study tokenized Japanese government bonds and bank deposits on Canton',
+          body: 'CantonNews (December 4, 2026): Nomura Research Institute and Digital Asset (Switzerland) GmbH announced December 2 a nonexclusive MOU to explore tokenized Japanese government bonds, tokenized bank deposits and other RWAs on Canton plus institutional connectivity. NRI is considering a Canton link for its I-STAR back-office stack and a new I-STAR/TZ service to capture blockchain balances and settlements while limiting changes firms make to legacy cores—a securities firm could trade on Canton yet still reconcile positions in systems it has run for years. The work is exploratory with no commercial launch date or bond issue; it complements but does not supersede Nomura–NRI–BOOSTRY’s October Canton wallet narrative or Progmat’s separate Digital Asset MOU for JGB tokenization and ministry sandbox hearings.',
+          url: 'https://cantonnews.org/nri-and-digital-asset-to-study-tokenized-japanese-government-bonds-and-bank-deposits-on-canton',
+        },
+        {
+          date: '2026-12-04',
+          tag: 'Markets',
+          title: 'Canton Roundup: CHYPE trades on Temple and Cantex as Alpend opens reward claims',
+          body: 'CantonNews (December 4, 2026): BitSafe’s one-for-one HYPE-backed CHYPE now lists on Temple (December 1, USDCx order book) and Cantex (December 2, CHYPE/CC pool)—buyers must convert quotes to a common unit because venues price the same asset in different numeraires. Canton Venues measured about $947k of CHYPE turnover on Temple over a rolling 24h on December 2 (volume snapshot, not Cantex depth). Alpend opened Ascent II reward claims December 2 without a programme-wide payout total. Canborsa widened deposit routes; Grofty aggregated daily network metrics in one explorer; Maha Wallet added in-wallet Cantex swaps plus a connect-to-Cantex charts path.',
+          url: 'https://cantonnews.org/canton-roundup-chype-trades-on-temple-and-cantex-as-alpend-opens-reward-claims',
+        },
+        {
           date: '2026-12-03',
           tag: 'Markets',
           title: 'Canton Coin goes live on Solana through Sunrise and LayerZero',
@@ -5808,6 +5829,9 @@ export const translations = {
       paginationNext: '下一页',
       titlePageSuffix: ' — 第 {page} / {total} 页',
       items: [
+        { date: '2026-12-04', tag: '技术', title: 'Loop 钱包上线 Super Validator 与 Featured App 链上治理锁', body: 'CantonNews（2026-12-04）：Loop Wallet 现于 Canton 主网支持 CIP-0127 治理锁——在 Send/Requests 界面创建、合并、解锁、提取归属期 CC、转移锁仓，以及为 SV 与 Featured App 要求置换锁定 CC。锁操作以带必填 memo 的转账形式路由至锁管理方 party（可零金额）。解锁将 CC 转入归属锁（默认：SV 365.25 天、Featured App 60 天；暂定 Featured App 锁可即时取回）。转移便于更换托管方而无需等归属期满；置换允许新出资方替换锁定 CC，接受/拒绝提案 90 日过期。界面建立在 10 月 23 日 SV 通过链上锁、950 万 CC Development Fund 交付、11 月 24 日 Splice 0.10.1 升级放行及无专用锁屏钱包的兼容模式之上；文引 Cashen 市场锁仓 12 月 1 日破 6 亿 CC。', url: 'https://cantonnews.org/loop-adds-on-chain-governance-locks-for-super-validators-and-featured-apps' },
+        { date: '2026-12-04', tag: '机构', title: '野村综合研究所与 Digital Asset 研究 Canton 上代币化日本国债与银行存款', body: 'CantonNews（2026-12-04）：野村综合研究所（NRI）与 Digital Asset（瑞士）GmbH 于 12 月 2 日宣布签署非独家 MOU，探索在 Canton 上发行代币化日本国债、代币化银行存款及其他 RWA，并帮助机构接入网络。NRI 正考虑为其 I-STAR 后台系统增加 Canton 连接，并研发 I-STAR/TZ 新服务以采集链上余额与交割数据、尽量少改金融机构既有核心——券商可在 Canton 成交却仍用多年运行的系统对账持仓。工作处于探索阶段，无商业化上线日或债券发行；与 10 月 Nomura–NRI–BOOSTRY 的 Canton 钱包叙事及 Progmat 另签 Digital Asset 的 JGB 代币化、财务省 sandbox 听证会互为补充、彼此独立。', url: 'https://cantonnews.org/nri-and-digital-asset-to-study-tokenized-japanese-government-bonds-and-bank-deposits-on-canton' },
+        { date: '2026-12-04', tag: '市场', title: 'Canton 综述：CHYPE 于 Temple 与 Cantex 交易，Alpend 开放奖励领取', body: 'CantonNews（2026-12-04）：BitSafe 一对一 HYPE 背书的 CHYPE 已上架 Temple（12 月 1 日，USDCx 订单簿）与 Cantex（12 月 2 日，CHYPE/CC 资金池）——同一资产以不同计价单位报价，买盘须先换算到同一单位。Canton Venues 测得 12 月 2 日前后 24 小时 Temple 上 CHYPE 成交额约 94.7 万美元（成交量快照，非 Cantex 深度）。Alpend 于 12 月 2 日开放 Ascent II 奖励领取，未公布计划总派发额。Canborsa 拓宽充值路径；Grofty 在单一浏览器聚合每日网络指标；Maha Wallet 增加钱包内 Cantex 兑换及连接 Cantex 图表界面的路径。', url: 'https://cantonnews.org/canton-roundup-chype-trades-on-temple-and-cantex-as-alpend-opens-reward-claims' },
         { date: '2026-12-03', tag: '市场', title: 'Canton Coin 经 Sunrise 与 LayerZero 上线 Solana', body: 'CantonNews（2026-12-03）：Solana 官方账号称 CC 已通过 Wormhole Labs 旗下挂牌网关 Sunrise 在 Solana 上线，并由 LayerZero 跨链——为 11 月 25 日接 BNB Smart Chain 后一周内第二条大型公链路线。Solana 上代币为桥接 CC，由 Canton 上原生 CC 一对一背书，合约由 LayerZero Labs 部署与管理，非原生发行。持币与对账须看清钱包或场所实际展示的资产代码；文内对比其与原生 CC 及此前 BSC 路线在构成、托管与赎回上的差异。', url: 'https://cantonnews.org/canton-coin-goes-live-on-solana-through-sunrise-and-layerzero' },
         { date: '2026-12-03', tag: '治理', title: 'Digital Asset 与 Outer Sunset 申请 1500 万 CC 建设 Canton Universal Burn', body: 'CantonNews（2026-12-03）：在 Super Validator 批准专用同步器 paymaster 式流量燃烧后，Outer Sunset（Five North 子公司）与 Digital Asset 于 12 月 2 日开启为期 21 天的 Development Fund 投票，申请 1500 万 CC 实现软件——500 万 CC 用于开发与测试里程碑，1000 万 CC 与采用挂钩（主网合约部署、第三方连续三个月生产运行，以及燃烧价值达 5000 万与 5 亿美元两档阈值）。运营商按十分钟区间上报流量，由 paymaster 在 Global Synchronizer 销毁 CC；各同步器仍须单独注册。第二阶段定价折扣不在本资助范围内。', url: 'https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn' },
         { date: '2026-12-03', tag: '机构', title: '机构何时需要自有 Canton 验证者节点', body: 'CantonNews（2026-12-03）：撰稿人 Andrei Druta（Launchnodes）说明机构何时应从托管在他人节点上的参与方迁移至专用验证者——五大信号：部署自有 Daml DAR、掌控节点与钱包密钥、合约数据不落在共享基础设施、自行管理流量充值与多同步器连接，以及通过联合验证（二选三确认）与去中心化命名空间阈值提升韧性。获批 NaaS 服务商可代运专用节点；文列托管、专属性、运维、韧性与迁出五类问题。团队通常经 DevNet→TestNet→MainNet 再切入生产。', url: 'https://cantonnews.org/when-an-organization-needs-its-own-canton-validator' },
