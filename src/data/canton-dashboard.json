@@ -1,63 +1,64 @@
 {
-  "snapshotDate": "2026-11-07",
+  "snapshotDate": "2026-12-05",
   "modelVersion": "1.1",
   "sources": [
     "https://ccview.io/",
-    "https://ccview.io/reports/canton-october-stats-2026/",
+    "https://ccview.io/reports/canton-november-stats-2026/",
+    "https://ccview.io/validators/",
     "https://cc.itrocket.space/analytics",
     "https://lighthouse.cantonloop.com/featured-app-locking",
     "https://lighthouse.cantonloop.com/validators",
     "https://canton.thetie.io/",
     "https://cctools.network/network",
-    "https://cantonnews.org/who-is-driving-activity-on-canton-network",
+    "https://cantonnews.org/network",
     "https://api.coingecko.com/api/v3/simple/price?ids=canton-network&vs_currencies=usd"
   ],
   "healthScore": {
-    "overall": 55.4,
+    "overall": 57.3,
     "regimeKey": "transition"
   },
   "compositeIndices": [
-    { "key": "adoption", "score": 35.6, "weight": 25 },
-    { "key": "tokenEquilibrium", "score": 67.5, "weight": 25 },
-    { "key": "validatorHealth", "score": 76.9, "weight": 20 },
-    { "key": "economicBreadth", "score": 51.4, "weight": 20 },
-    { "key": "faCapital", "score": 40.0, "weight": 10 }
+    { "key": "adoption", "score": 30.6, "weight": 25 },
+    { "key": "tokenEquilibrium", "score": 76.1, "weight": 25 },
+    { "key": "validatorHealth", "score": 73.7, "weight": 20 },
+    { "key": "economicBreadth", "score": 54.1, "weight": 20 },
+    { "key": "faCapital", "score": 50.3, "weight": 10 }
   ],
   "kpis": {
-    "ccPriceUsd": 0.095,
-    "weightedPrice12mUsd": 0.129,
-    "burnOffsetPct": 67.5,
-    "activeParties30d": 26510,
-    "activePartyRatioPct": 2.8,
-    "liveValidatorRatioPct": 52.9,
-    "top2ConcentrationPct": 58.2,
-    "transfers30d": 4100000,
-    "transfersPerActiveParty": 154.66,
-    "liveValidators": 823,
-    "registeredValidators": 1556,
-    "registeredParties": 940535,
-    "activeSvNodes": 47,
+    "ccPriceUsd": 0.066,
+    "weightedPrice12mUsd": 0.067,
+    "burnOffsetPct": 76.1,
+    "activeParties30d": 17960,
+    "activePartyRatioPct": 1.8,
+    "liveValidatorRatioPct": 46.1,
+    "top2ConcentrationPct": 53.6,
+    "transfers30d": 5230000,
+    "transfersPerActiveParty": 291.2,
+    "liveValidators": 740,
+    "registeredValidators": 1606,
+    "registeredParties": 981642,
+    "activeSvNodes": 49,
     "targetSvNodes": 60,
-    "circulatingSupply": 40010000000,
-    "featuredApps": 144,
-    "faLockedCc": 800200000,
-    "flowAnchorUsd": 0.058,
-    "annualTrafficFeesUsd": 576210000
+    "circulatingSupply": 40170000000,
+    "featuredApps": 151,
+    "faLockedCc": 1010000000,
+    "flowAnchorUsd": 0.082,
+    "annualTrafficFeesUsd": 475716667
   },
   "scenarios": {
-    "bear": { "probabilityPct": 30, "endPriceUsd": 0.058 },
-    "base": { "probabilityPct": 50, "endPriceUsd": 0.095 },
-    "bull": { "probabilityPct": 20, "endPriceUsd": 0.171 }
+    "bear": { "probabilityPct": 30, "endPriceUsd": 0.034 },
+    "base": { "probabilityPct": 50, "endPriceUsd": 0.066 },
+    "bull": { "probabilityPct": 20, "endPriceUsd": 0.119 }
   },
   "metricScores": [
-    { "key": "activePartyRatio", "current": "2.8%", "target": "10.0%", "score": 28.2 },
-    { "key": "transfersPerActiveParty", "current": "154.66", "target": "200.00", "score": 77.3 },
-    { "key": "burnOffset", "current": "67.5%", "target": "100.0%", "score": 67.5 },
-    { "key": "liveValidatorRatio", "current": "52.9%", "target": "70.0%", "score": 75.6 },
-    { "key": "activeSvNodes", "current": "47", "target": "60", "score": 78.3 },
-    { "key": "top2Concentration", "current": "58.2%", "target": "30.0%", "score": 59.7, "lowerIsBetter": true },
-    { "key": "top8Concentration", "current": "82.8%", "target": "60.0%", "score": 43.0, "lowerIsBetter": true },
-    { "key": "faLockedSupply", "current": "2.0%", "target": "5.0%", "score": 40.0 }
+    { "key": "activePartyRatio", "current": "1.8%", "target": "10.0%", "score": 18.3 },
+    { "key": "transfersPerActiveParty", "current": "291.20", "target": "200.00", "score": 100.0 },
+    { "key": "burnOffset", "current": "76.1%", "target": "100.0%", "score": 76.1 },
+    { "key": "liveValidatorRatio", "current": "46.1%", "target": "70.0%", "score": 65.8 },
+    { "key": "activeSvNodes", "current": "49", "target": "60", "score": 81.7 },
+    { "key": "top2Concentration", "current": "53.6%", "target": "30.0%", "score": 66.3, "lowerIsBetter": true },
+    { "key": "top8Concentration", "current": "83.3%", "target": "60.0%", "score": 41.8, "lowerIsBetter": true },
+    { "key": "faLockedSupply", "current": "2.5%", "target": "5.0%", "score": 50.3 }
   ],
   "history": [
     {
@@ -118,6 +119,26 @@
         "activePartyRatioPct": 2.8,
         "liveValidatorRatioPct": 52.9,
         "top2ConcentrationPct": 58.2
+      }
+    },
+    {
+      "snapshotDate": "2026-12-05",
+      "modelVersion": "1.1",
+      "healthScore": 57.3,
+      "compositeIndices": [
+        { "key": "adoption", "score": 30.6, "weight": 25 },
+        { "key": "tokenEquilibrium", "score": 76.1, "weight": 25 },
+        { "key": "validatorHealth", "score": 73.7, "weight": 20 },
+        { "key": "economicBreadth", "score": 54.1, "weight": 20 },
+        { "key": "faCapital", "score": 50.3, "weight": 10 }
+      ],
+      "kpis": {
+        "ccPriceUsd": 0.066,
+        "burnOffsetPct": 76.1,
+        "activeParties30d": 17960,
+        "activePartyRatioPct": 1.8,
+        "liveValidatorRatioPct": 46.1,
+        "top2ConcentrationPct": 53.6
       }
     }
   ]
