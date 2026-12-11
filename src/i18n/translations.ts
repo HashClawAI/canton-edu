@@ -327,6 +327,41 @@ export const translations = {
       titlePageSuffix: ' — page {page} of {total}',
       items: [
         {
+          date: '2026-12-10',
+          tag: 'Institutions',
+          title: 'HQLAx settles its first securities loan on Canton with HSBC taking part',
+          body: 'CantonNews (December 10, 2026): HQLAx completed its first securities loan settled on Canton—HSBC participated while a U.S. Treasury was on loan against a basket of equities as collateral. HQLAx tokenized both legs on its platform and exchanged them together in delivery-versus-delivery so neither side delivered before the other. The release does not name HSBC as borrower or lender, identify the counterparty, or disclose size or term. HQLAx frames the trade as eliminating the timing gap between separate deliveries without estimating funding or capital savings. The milestone follows April announcements of Broadridge and Digital Asset minority stakes and a planned migration to Canton subject to Luxembourg regulatory approval—context for HQLAx Foundation membership on December 9.',
+          url: 'https://cantonnews.org/hqlax-settles-its-first-securities-loan-on-canton-with-hsbc-taking-part',
+        },
+        {
+          date: '2026-12-10',
+          tag: 'Institutions',
+          title: 'CCIL selects Canton for onchain settlement in India’s institutional markets',
+          body: 'CantonNews (December 10, 2026): The Clearing Corporation of India Limited (CCIL)—central counterparty for Indian government bonds, money markets, and FX—announced a strategic collaboration with Digital Asset to integrate Canton alongside existing fixed-income, derivatives, FX, and money-market infrastructure. The partners cite interoperability with privacy and regulatory controls institutions require; CCIL managing director Nand Kishore framed distributed ledger work as strengthening market connectivity without sacrificing trust, security, or supervision. No pilot date, first product, synchronizer role, cash-leg design, or RBI approval status is disclosed.',
+          url: 'https://cantonnews.org/ccil-selects-canton-for-onchain-settlement-in-india-s-institutional-markets',
+        },
+        {
+          date: '2026-12-10',
+          tag: 'Institutions',
+          title: 'Canton confirms SG-FORGE met the $10 million test for its stablecoins',
+          body: 'CantonNews (December 10, 2026): Canton’s Tokenomics Committee marked complete Société Générale SG-FORGE’s Canton milestone—both EUR CoinVertible (EURCV) and USD CoinVertible (USDCV) deployed on mainnet and at least one used in a single production transaction worth $10 million or more under the May-approved plan (deadline December 31). The notice does not identify which coin, exact value, counterparties, or transaction date. Combined with an earlier Prime Services collateral milestone cleared September 30, Société Générale has now satisfied two distinct $10 million tests under CIP-0115. The committee also requests release of one Super Validator reward weight unit (eight units possible across milestones).',
+          url: 'https://cantonnews.org/canton-confirms-sg-forge-met-the-10-million-test-for-its-stablecoins',
+        },
+        {
+          date: '2026-12-10',
+          tag: 'Governance',
+          title: 'Canton committee sets a six-month minimum penalty for Super Validator lock violations',
+          body: 'CantonNews (December 10, 2026): Following Super Validator Accountability Committee input, Canton’s Tokenomics Committee approved December 9 terms if a Super Validator moves CC in breach of locking obligations: status remains but minting weight falls near zero for at least six months (penalty = max of six months or moved amount ÷ min(lock balance, 300M CC) × 365.25 days, with no fixed maximum period and discretion for further governance). Separately, the committee recommended temporarily cutting the minimum per-transfer lock test from 10,000 CC to 100 CC for custodian integration testing—subject to Super Validator onchain approval—while keeping each operator’s total obligation; the 10,000 CC minimum would return afterward.',
+          url: 'https://cantonnews.org/canton-committee-sets-a-six-month-minimum-penalty-for-super-validator-lock-violations',
+        },
+        {
+          date: '2026-12-10',
+          tag: 'Institutions',
+          title: 'Zeconomy records an XRP-backed invoice financing pilot on Canton',
+          body: 'CantonNews (December 10, 2026): Zeconomy reported December 9 completion of a U.S. subcontractor invoice-financing pilot—bank dollars advanced via specialty finance while XRP collateral stayed in escrow on the XRP Ledger and Canton gave entitled parties a private reconciled record linking cash, escrow, and invoice status. After three weeks the invoice paid in full, dollars returned, and XRP released without sale—documenting repayment, not default. Zeconomy calls the structure RAPS (Risk Allocation and Pledge Structure), separating cash funding from collateral risk; the release gives no transaction size or fee and notes work toward a future bitcoin-collateral trial.',
+          url: 'https://cantonnews.org/zeconomy-records-an-xrp-backed-invoice-financing-pilot-on-canton',
+        },
+        {
           date: '2026-12-09',
           tag: 'Institutions',
           title: 'Canton Foundation welcomes Ember Protocol, FTP Tech, and HQLAx',
@@ -5955,6 +5990,11 @@ export const translations = {
       paginationNext: '下一页',
       titlePageSuffix: ' — 第 {page} / {total} 页',
       items: [
+        { date: '2026-12-10', tag: '机构', title: 'HQLAx 在 Canton 完成首笔证券借贷结算，汇丰参与', body: 'CantonNews（2026-12-10）：HQLAx 在 Canton 完成首笔证券借贷结算——汇丰参与；借入标的为美国国债，抵押为一篮子股票。HQLAx 在平台两侧代币化并以交割对付（DvD）同步交换，避免单方先交后等。通告未说明汇丰为借入方或贷出方、未披露对手方及规模或期限。HQLAx 称此举消除分步交割的时间差，未估算资金或资本节省。里程碑承接 4 月 Broadridge 与 Digital Asset 少数股权投资及拟迁入 Canton（视卢森堡监管审批）的公开计划——与 12 月 9 日 HQLAx 入会的背景相呼应。', url: 'https://cantonnews.org/hqlax-settles-its-first-securities-loan-on-canton-with-hsbc-taking-part' },
+        { date: '2026-12-10', tag: '机构', title: '印度 CCIL 选择 Canton 用于机构市场链上结算', body: 'CantonNews（2026-12-10）：印度清算公司 CCIL（国债、货币市场与外汇中央对手方）宣布与 Digital Asset 战略合作，在既有固收、衍生品、外汇与货币市场基础设施旁集成 Canton。合作方强调在机构所需隐私与监管控制下的互操作；CCIL 董事总经理 Nand Kishore 称分布式账本有助于市场互联而不牺牲信任、安全与监管。未披露试点时间、首个产品、同步器角色、法币腿设计或 RBI 审批状态。', url: 'https://cantonnews.org/ccil-selects-canton-for-onchain-settlement-in-india-s-institutional-markets' },
+        { date: '2026-12-10', tag: '机构', title: 'Canton 确认 SG-FORGE 达成稳定币 1000 万美元测试', body: 'CantonNews（2026-12-10）：Canton Tokenomics 委员会宣布 Société Générale 旗下 SG-FORGE 完成 Canton 里程碑——欧元 EURCV 与美元 USDCV 均已部署主网，且至少一笔生产交易达到 1000 万美元门槛（5 月批准计划，截止 12 月 31 日）。通告未说明哪一币种、确切金额、对手方或交易日期。结合 9 月 30 日已完成的 Prime Services 抵押品里程碑，法兴在 CIP-0115 下已满足两项各 1000 万美元的不同测试。委员会同时申请释放 1 单位 Super Validator 奖励权重（各里程碑合计最多 8 单位）。', url: 'https://cantonnews.org/canton-confirms-sg-forge-met-the-10-million-test-for-its-stablecoins' },
+        { date: '2026-12-10', tag: '治理', title: 'Canton 委员会设定 Super Validator 锁仓违规最低六个月权重处罚', body: 'CantonNews（2026-12-10）：依 Super Validator Accountability 委员会建议，Tokenomics 委员会 12 月 9 日批准：若 SV 违规动用应锁 CC，身份保留但铸币权重降至接近零，至少六个月（处罚 = max(六个月, 违规动用额 ÷ min(锁仓余额, 3 亿 CC) × 365.25 天)，无固定上限，保留进一步治理裁量）。另建议将单笔锁仓测试最低转账额由 1 万 CC 暂降至 100 CC 供托管方集成测试——须 SV 链上批准——各主体总锁仓义务不变；测试期后拟恢复 1 万 CC 下限。', url: 'https://cantonnews.org/canton-committee-sets-a-six-month-minimum-penalty-for-super-validator-lock-violations' },
+        { date: '2026-12-10', tag: '机构', title: 'Zeconomy 在 Canton 记录 XRP 抵押应收账款融资试点', body: 'CantonNews（2026-12-10）：Zeconomy 12 月 9 日报告完成美国分包商应收账款融资试点——专业金融平台通过银行美元放款，XRP 抵押托管于 XRP Ledger，Canton 向有权方提供联结现金、托管与发票状态的私密对账记录。三周后发票全额支付，美元回笼、XRP 释放且未出售——记录的是正常回款而非违约。Zeconomy 称架构为 RAPS（风险分配与质押结构），分离资金供应与抵押风险；通告未披露交易规模或费用，并提及后续拟试验比特币抵押。', url: 'https://cantonnews.org/zeconomy-records-an-xrp-backed-invoice-financing-pilot-on-canton' },
         { date: '2026-12-09', tag: '机构', title: 'Canton Foundation 欢迎 Ember Protocol、FTP Tech 与 HQLAx 入会', body: 'Canton Foundation（2026-12-09）：三家机构加入基金会——Ember Protocol Inc.、FTP Tech LLC 与 HQLAx。Ember 与资管及上市公司合作发行代币化投资产品；在 Canton 上发行 eXAU 与 eXAG（代币化金银），并探索算力与可再生能源等 RWA 类别，拟贡献发行与分销经验。FTP Tech 兼具 Web3 工程、验证者运营、安全与智能体 AI——含智能体钱包与交易工具、x402 支付基础设施、CanTrustAI、Development Fund 贡献，以及 Canton 支付与外部 party 签名的开源实现与节点服务。HQLAx 为机构提供证券借贷、回购与保证金场景的抵押与结算基础设施，正将其平台与相关资产引入 Canton，聚焦证券融资与生态互操作。通告将三者参与定位为扩展代币化资产、开发者与支付轨道及抵押流动性。', url: 'https://canton.foundation/canton-foundation-welcomes-three-new-members-december-2026-update/' },
         { date: '2026-12-09', tag: '治理', title: 'Canton 批准高盛公司赚取 Super Validator 奖励的方案', body: 'CantonNews（2026-12-09）：Super Validator 于 12 月 8 日批准 CIP-0134——十一票赞成、两票未投——为 Goldman Sachs & Co. LLC 提供将 Canton 用于资本市场并据此获取奖励的路径。批准条款将奖励权重上限定为十单位（安排下的天花板，非固定 CC 或美元支付）。合格活动统计各战略领域中的生产采用，区分试点与商用落地；公开提案未点名客户、最低成交量或已达成里程碑。Tokenomics 与 Accountability 委员会将审查证据——含可保密处理的商业敏感材料——并确认里程碑达成，累计奖励拟进入托管。高盛伞形提案追溯至 9 月；12 月表决解决的是 Canton 是否认可该安排，而非已赚取权重多少或是否有资产上链转移。', url: 'https://cantonnews.org/canton-approves-a-plan-for-goldman-sachs-to-earn-super-validator-rewards' },
         { date: '2026-12-09', tag: '生态', title: 'Canton 综述：IntellectEU 开放应用市场、ChainSafe 公开桥接测试证据', body: 'CantonNews（2026-12-09）：IntellectEU 在 Blockchain Manager 内上线 CatalyX Marketplace——运营方可部署 Noves Data App 于自有环境做交易分类报表、经 DFNS 连接钱包签名（密钥留存 DFNS）、或用 Kairo 获取 Canton 原生资产互换报价；目录标明需验证者托管或与第三方账户对接的服务。ChainSafe 12 月中台报告公布 2025 年 12 月 14 日 Ethereum–Canton PROMPT 往返测试验证（以太坊存入 12 枚、Canton 发行 12 枚，返还路径燃烧并在以太坊释放）。Certora 发布开源 Daml Package Analyzer 依赖关系图供变更审查。Selay 用户可在钱包内经 OneSwap 兑换支持的 Canton 资产，无需另开交易应用。', url: 'https://cantonnews.org/canton-roundup-intellecteu-opens-its-marketplace-and-chainsafe-documents-a-bridge-test' },
