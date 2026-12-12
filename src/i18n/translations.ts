@@ -327,6 +327,27 @@ export const translations = {
       titlePageSuffix: ' — page {page} of {total}',
       items: [
         {
+          date: '2026-12-11',
+          tag: 'Institutions',
+          title: 'Nasdaq, BNY and Payward test how tokenized shares could settle on Canton',
+          body: 'CantonNews (December 11, 2026): Nasdaq, BNY Mellon and Payward simulated same-day settlement of a tokenized stock trade on Canton—each custodian followed cash and securities onchain and reconciled records when two independent custodians back the buyer and seller. Nasdaq disclosed the test December 10 alongside its Latitude ATS plans for issuer-sponsored tokenized equities; LeveL Markets would operate the venue, Eqlipse handles execution, and Eqlipse Digital connects the ecosystem to Canton while issuers or transfer agents retain the authoritative shareholder register. The simulation reports no live volume; opening Latitude to investors is separate from the technical test and Nasdaq targets Q2 2027 subject to regulatory approval—Payward expects BNY and itself to be Latitude’s first settlement counterparties.',
+          url: 'https://cantonnews.org/nasdaq-bny-and-payward-test-how-tokenized-shares-could-settle-on-canton',
+        },
+        {
+          date: '2026-12-11',
+          tag: 'Ecosystem',
+          title: 'Chainlink brings S&P’s stablecoin peg assessments to Canton',
+          body: 'CantonNews (December 11, 2026): On December 9 Chainlink made S&P Global Ratings’ Stablecoin Stability Assessments available on Canton via DataLink so institutions can embed a five-point peg-strength view inside settlement and monitoring applications—not just spot prices. S&P’s framework weighs reserve quality, market-risk of assets, redemption rights, secondary liquidity, failure-mode treatment, and peg history; the score is an opinion on peg stability, not a credit rating or redemption guarantee. October 2025 collaboration preceded Base availability; the new step targets Canton builders and banks setting minimum acceptance standards. The release names no institution already enforcing a particular cutoff.',
+          url: 'https://cantonnews.org/chainlink-brings-s-p-s-stablecoin-peg-assessments-to-canton',
+        },
+        {
+          date: '2026-12-11',
+          tag: 'Ecosystem',
+          title: 'Canton roundup – HQLAx joins the Foundation and Fujitsu applies to run a validator',
+          body: 'CantonNews (December 11, 2026): HQLAx joined the Canton Foundation with December members Ember Protocol and FTP Tech—distinct from operator approval. Fujitsu Limited is among nine validator applicants (including Cyfrin and BLOSAFE) with community review open until December 16; five operators—Ember, M24 Venture Capital, Meldora, Vygl, Zenyield—received approval pending mainnet allocation (Ember appears both as new member and approved operator). Tokenomics Committee December 9 decisions recognized SG-FORGE’s stablecoin deployment milestone under Société Générale’s Super Validator plan, reinstated OneSwap Sats Terminal as asset-moving, and gave Nuxaris until December 21 on cBNB liquidity. Trading and builder notes include Temple’s second cSOL/SBC market, Supanova Connect for app linking, and MahaWallet/Rocky wallet swap additions—against a Franco-German taskforce report citing Canton as an example of institution-controlled interoperable apps (page 70, no government deployment announced).',
+          url: 'https://cantonnews.org/canton-roundup-hqlax-joins-the-foundation-and-fujitsu-applies-to-run-a-validator',
+        },
+        {
           date: '2026-12-10',
           tag: 'Institutions',
           title: 'HQLAx settles its first securities loan on Canton with HSBC taking part',
@@ -5990,6 +6011,9 @@ export const translations = {
       paginationNext: '下一页',
       titlePageSuffix: ' — 第 {page} / {total} 页',
       items: [
+        { date: '2026-12-11', tag: '机构', title: 'Nasdaq、BNY 与 Payward 在 Canton 测试代币化股票如何结算', body: 'CantonNews（2026-12-11）：Nasdaq、BNY Mellon 与 Payward 在 Canton 模拟代币化股票同日交割——买卖双方由不同托管人背书时，各方在链上跟踪现金与证券并对账。Nasdaq 于 12 月 10 日连同 Latitude ATS（发行人支持的代币化股票交易场所）计划披露测试；LeveL Markets 拟运营该场所，Eqlipse 负责执行，Eqlipse Digital 将生态接入 Canton，发行人或过户代理仍维护权威股东名册。模拟未披露真实成交量；向投资者开放 Latitude 与技术验证是两步，Nasdaq 目标 2027 年二季度上线，须监管批准——Payward 预期 BNY 与其自身为 Latitude 首批结算对手方。', url: 'https://cantonnews.org/nasdaq-bny-and-payward-test-how-tokenized-shares-could-settle-on-canton' },
+        { date: '2026-12-11', tag: '生态', title: 'Chainlink 将标普稳定币锚定评估引入 Canton', body: 'CantonNews（2026-12-11）：Chainlink 于 12 月 9 日通过 DataLink 在 Canton 提供标普全球评级 Stablecoin Stability Assessments，使机构可在结算与监控应用内嵌入五级锚定强度视图，而非仅凭报价。标普框架考察储备质量、资产市场风险、赎回权、二级市场流动性、违约处理与锚定历史；评分为对锚定稳定性的意见，非信用评级或赎回承诺。2025 年 10 月合作先于 Base 上线；新进展面向 Canton 开发者与银行设定最低接受标准。通告未点名已执行特定阈值的机构。', url: 'https://cantonnews.org/chainlink-brings-s-p-s-stablecoin-peg-assessments-to-canton' },
+        { date: '2026-12-11', tag: '生态', title: 'Canton 综述：HQLAx 入会、富士通申请运行验证者', body: 'CantonNews（2026-12-11）：HQLAx 与 12 月新成员 Ember Protocol、FTP Tech 一同加入 Canton Foundation——与运营方审批不同。富士通株式会社为九家验证者申请方之一（含 Cyfrin、BLOSAFE），社区审议至 12 月 16 日；五家运营方——Ember、M24 Venture Capital、Meldora、Vygl、Zenyield——已获批准，待主网分配（Ember 同时为新成员与获批运营方）。Tokenomics 委员会 12 月 9 日决议确认 SG-FORGE 稳定币部署里程碑（法兴 SV 计划下）、恢复 OneSwap Sats Terminal 资产转移资格，并给予 Nuxaris 至 12 月 21 日处理 cBNB 流动性。交易与建设动态含 Temple 第二个 cSOL/SBC 市场、Supanova Connect 应用互联，以及 MahaWallet/Rocky 钱包互换扩展——背景为法德联合工作组报告在第 70 页将 Canton 列为机构可控互操作应用范例（无政府部署公告）。', url: 'https://cantonnews.org/canton-roundup-hqlax-joins-the-foundation-and-fujitsu-applies-to-run-a-validator' },
         { date: '2026-12-10', tag: '机构', title: 'HQLAx 在 Canton 完成首笔证券借贷结算，汇丰参与', body: 'CantonNews（2026-12-10）：HQLAx 在 Canton 完成首笔证券借贷结算——汇丰参与；借入标的为美国国债，抵押为一篮子股票。HQLAx 在平台两侧代币化并以交割对付（DvD）同步交换，避免单方先交后等。通告未说明汇丰为借入方或贷出方、未披露对手方及规模或期限。HQLAx 称此举消除分步交割的时间差，未估算资金或资本节省。里程碑承接 4 月 Broadridge 与 Digital Asset 少数股权投资及拟迁入 Canton（视卢森堡监管审批）的公开计划——与 12 月 9 日 HQLAx 入会的背景相呼应。', url: 'https://cantonnews.org/hqlax-settles-its-first-securities-loan-on-canton-with-hsbc-taking-part' },
         { date: '2026-12-10', tag: '机构', title: '印度 CCIL 选择 Canton 用于机构市场链上结算', body: 'CantonNews（2026-12-10）：印度清算公司 CCIL（国债、货币市场与外汇中央对手方）宣布与 Digital Asset 战略合作，在既有固收、衍生品、外汇与货币市场基础设施旁集成 Canton。合作方强调在机构所需隐私与监管控制下的互操作；CCIL 董事总经理 Nand Kishore 称分布式账本有助于市场互联而不牺牲信任、安全与监管。未披露试点时间、首个产品、同步器角色、法币腿设计或 RBI 审批状态。', url: 'https://cantonnews.org/ccil-selects-canton-for-onchain-settlement-in-india-s-institutional-markets' },
         { date: '2026-12-10', tag: '机构', title: 'Canton 确认 SG-FORGE 达成稳定币 1000 万美元测试', body: 'CantonNews（2026-12-10）：Canton Tokenomics 委员会宣布 Société Générale 旗下 SG-FORGE 完成 Canton 里程碑——欧元 EURCV 与美元 USDCV 均已部署主网，且至少一笔生产交易达到 1000 万美元门槛（5 月批准计划，截止 12 月 31 日）。通告未说明哪一币种、确切金额、对手方或交易日期。结合 9 月 30 日已完成的 Prime Services 抵押品里程碑，法兴在 CIP-0115 下已满足两项各 1000 万美元的不同测试。委员会同时申请释放 1 单位 Super Validator 奖励权重（各里程碑合计最多 8 单位）。', url: 'https://cantonnews.org/canton-confirms-sg-forge-met-the-10-million-test-for-its-stablecoins' },
