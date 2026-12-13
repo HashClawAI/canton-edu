@@ -327,6 +327,41 @@ export const translations = {
       titlePageSuffix: ' — page {page} of {total}',
       items: [
         {
+          date: '2026-12-12',
+          tag: 'Institutions',
+          title: 'What are financial institutions actually gaining from Canton?',
+          body: 'CantonNews (December 12, 2026): TUNDE’s analysis separates demonstrated activity from proven network-level profitability—Broadridge DLR on Canton reported ~$354B average daily repo in March 2026 (not total Canton volume); Société Générale’s $10M tokenized Treasury collateral acceptance on Canton showed onchain transfer into bank systems without claiming recurring repo scale; collateral mobility, intraday financing, and tokenized products offer operational upside but faster settlement can raise liquidity needs if netting weakens. Canton’s SG daylight-overdraft case study predates DLR’s 2023 Canton migration. IMF and Finadium caveats note fragmented tokenized markets and affiliated-repo concentration—promising evidence, adoption ≠ guaranteed returns.',
+          url: 'https://cantonnews.org/what-are-financial-institutions-actually-gaining-from-canton',
+        },
+        {
+          date: '2026-12-12',
+          tag: 'Ecosystem',
+          title: 'Canton roundup – Modulo acquires Cansai and Cancore details its 50 million CNRX pool',
+          body: 'CantonNews (December 12, 2026): Modulo announced December 10 acquisition of Cansai—the Tenkai-built iPhone Canton wallet—folding infrastructure into Modulo without disclosed price, migration steps, or Tenkai acquisition; Cancore fixed its Genesis pool at 50M CNRX (5% supply, expandable), portal open December 8 for mainnet trades April 7–December 8 with weekly points before claim-rate disclosure; snapshot date not set. Send invites early testers to a rebuilt multichain app (Base, Canton, Robinhood) beyond its Base–Canton bridge; Selay adds in-wallet swaps for Supanova/OnePump tokens BLESSAH, YESSAH, and JOSE alongside existing OneSwap support.',
+          url: 'https://cantonnews.org/canton-roundup-modulo-acquires-cansai-and-cancore-details-its-50-million-cnrx-pool',
+        },
+        {
+          date: '2026-12-12',
+          tag: 'Markets',
+          title: 'REX-Osprey moves effective date for Canton Coin ETF amendment to January 8',
+          body: 'CantonNews (December 12, 2026): ETF Opportunities Trust filed December 10 with the SEC to push the effective date of post-effective amendment No. 486 for the proposed REX-Osprey Canton Coin ETF from December 11, 2026 to January 8, 2027—a 28-day slide on the same paperwork, not an exchange listing date or SEC approval. The trust’s December 1, 2025 filing chain set November 12, 2026 before this revision; Grayscale’s separate Canton ETF filing is unrelated.',
+          url: 'https://cantonnews.org/rex-osprey-moves-effective-date-for-canton-coin-etf-amendment-to-january-8',
+        },
+        {
+          date: '2026-12-12',
+          tag: 'Institutions',
+          title: 'LSEG and Broadridge plan to bring bank deposit money to Canton repo trades',
+          body: 'CantonNews (December 12, 2026): LSEG and Broadridge announced December 10 two planned links for Broadridge’s Canton-based Distributed Ledger Repo—connecting LSEG Digital Settlement House (DiSH) for 24/7 commercial-bank deposit cash settlement on DLR (building on DiSH Cash intraday repo trials on Canton), and Broadridge DLX to LSEG’s Digital Securities Depository so eligible digital UK gilts held at LSEG can collateralize short-term funding from firm systems. LSEG holds UK Digital Securities Sandbox Gate 2 depository approval; digital-native bonds first, tokenized legacy assets later need approval. DLR averaged ~$397B/day in November on the existing platform; DiSH usage share not quantified.',
+          url: 'https://cantonnews.org/lseg-and-broadridge-plan-to-bring-bank-deposit-money-to-canton-repo-trades',
+        },
+        {
+          date: '2026-12-12',
+          tag: 'Technology',
+          title: 'Canton developer roundup – Equilibrium proposes a health check for validators',
+          body: 'CantonNews (December 12, 2026): Equilibrium’s December 10 Development Fund package (Olli Tiainen) merges four open-source validator tools—Vitals, Horizon, Drift, Reentry—for pre-upgrade or scheduled health checks against published Splice references; asks 3.455M CC engineering plus up to 2.305M CC adoption (5.76M CC base, 7.08M CC max with optional quarters). Digital Asset’s December 8 request seeks 30.35M CC over seven months for broader post-quantum migration work toward July 2027 beyond December 19 ML-DSA activation. Noders’ DamlForge milestone-one vote closed December 10 at 40% (2/5 eligible yes, 3 non-votes) below the 51% threshold despite unanimous ballots cast.',
+          url: 'https://cantonnews.org/canton-developer-roundup-equilibrium-proposes-a-health-check-for-validators',
+        },
+        {
           date: '2026-12-11',
           tag: 'Institutions',
           title: 'Nasdaq, BNY and Payward test how tokenized shares could settle on Canton',
@@ -6011,6 +6046,11 @@ export const translations = {
       paginationNext: '下一页',
       titlePageSuffix: ' — 第 {page} / {total} 页',
       items: [
+        { date: '2026-12-12', tag: '机构', title: '金融机构从 Canton 实际获得什么？', body: 'CantonNews（2026-12-12）：TUNDE 分析区分已展示活动与经独立验证的网络级盈利——Broadridge 在 Canton 上的 DLR 2026 年 3 月称日均回购约 3540 亿美元（非 Canton 全网交易量）；法兴 1000 万美元代币化国债抵押在 Canton 上被接受表明链上转移可入账行系统，未声称已形成规模化回购业务；抵押流动性、日内融资与代币化产品带来运营空间，但若轧差减弱，更快结算可能提高流动性前置需求。Canton 公布的法兴 daylight overdraft 案例早于 DLR 2023 年迁入 Canton。IMF 与 Finadium 提醒代币化市场碎片化及关联方回购集中——证据向好，采用不等于已证实回报。', url: 'https://cantonnews.org/what-are-financial-institutions-actually-gaining-from-canton' },
+        { date: '2026-12-12', tag: '生态', title: 'Canton 综述：Modulo 收购 Cansai、Cancore 披露 5000 万 CNRX 池', body: 'CantonNews（2026-12-12）：Modulo 12 月 10 日宣布收购 Tenkai 打造的 iPhone Canton 钱包 Cansai 并将基础设施并入 Modulo——未披露价格、迁移步骤或 Tenkai 本身收购；Cancore 将 Genesis 池定为 5000 万 CNRX（占供应 5%，可扩容），12 月 8 日开放门户供 4 月 7 日至 12 月 8 日主网交易查资格，按周积分分配，兑换率待申领门户公布，快照日未定。Send 邀请早期测试者试用重建的多链应用（Base、Canton、Robinhood），超出既有 Base–Canton 桥；Selay 在钱包内新增 Supanova/OnePump 代币 BLESSAH、YESSAH、JOSE 互换，并保留 OneSwap 支持。', url: 'https://cantonnews.org/canton-roundup-modulo-acquires-cansai-and-cancore-details-its-50-million-cnrx-pool' },
+        { date: '2026-12-12', tag: '市场', title: 'REX-Osprey 将 Canton Coin ETF 修正案生效日推迟至 1 月 8 日', body: 'CantonNews（2026-12-12）：ETF Opportunities Trust 12 月 10 日向 SEC 备案，将拟议 REX-Osprey Canton Coin ETF 后生效修正案第 486 号生效日由 2026 年 12 月 11 日推至 2027 年 1 月 8 日——同一注册文书延后 28 天，非交易所上市日或 SEC 批准。信托 2025 年 12 月 1 日提交的链条曾由 11 月 12 日备案设定 2026 年 12 月 11 日；Grayscale 另案 Canton ETF 申请与此无关。', url: 'https://cantonnews.org/rex-osprey-moves-effective-date-for-canton-coin-etf-amendment-to-january-8' },
+        { date: '2026-12-12', tag: '机构', title: 'LSEG 与 Broadridge 计划在 Canton 回购交易中接入银行存款资金', body: 'CantonNews（2026-12-12）：LSEG 与 Broadridge 12 月 10 日宣布为 Broadridge 基于 Canton 的分布式账本回购（DLR）规划两项连接——将 LSEG 数字结算所（DiSH）接入以在 DLR 上 7×24 用商业银行存款结算现金腿（承接 Canton 上 DiSH Cash 日内回购试验），并将 Broadridge DLX 对接 LSEG 数字证券存管，使在 LSEG 持有的合格数字化英国国债可从机构系统用作短期融资抵押。LSEG 获英国数字证券沙盒 Gate 2 存管批准；先数字原生债券，传统资产代币化扩展须另行审批。DLR 在现有平台上 11 月日均约 3970 亿美元；DiSH 占比未量化。', url: 'https://cantonnews.org/lseg-and-broadridge-plan-to-bring-bank-deposit-money-to-canton-repo-trades' },
+        { date: '2026-12-12', tag: '技术', title: 'Canton 开发者综述：Equilibrium 提议验证者健康检查工具', body: 'CantonNews（2026-12-12）：Equilibrium 12 月 10 日发展基金合并包（Olli Tiainen）整合四套开源验证者工具 Vitals、Horizon、Drift、Reentry，在升级前或定时对照公开 Splice 参考做健康检查；申请 345.5 万 CC 工程费加最高 230.5 万 CC 采用奖励（基础 576 万 CC，含可选季度最高 708 万 CC）。Digital Asset 12 月 8 日另申请 3035 万 CC、七个月，面向 2027 年 7 月更广后量子迁移，补充 12 月 19 日 ML-DSA 激活。Noders DamlForge 里程碑一表决 12 月 10 日结束得 40%（5 名合格选民 2 票赞成、3 人未投），低于 51% 门槛——虽已投选票均赞成。', url: 'https://cantonnews.org/canton-developer-roundup-equilibrium-proposes-a-health-check-for-validators' },
         { date: '2026-12-11', tag: '机构', title: 'Nasdaq、BNY 与 Payward 在 Canton 测试代币化股票如何结算', body: 'CantonNews（2026-12-11）：Nasdaq、BNY Mellon 与 Payward 在 Canton 模拟代币化股票同日交割——买卖双方由不同托管人背书时，各方在链上跟踪现金与证券并对账。Nasdaq 于 12 月 10 日连同 Latitude ATS（发行人支持的代币化股票交易场所）计划披露测试；LeveL Markets 拟运营该场所，Eqlipse 负责执行，Eqlipse Digital 将生态接入 Canton，发行人或过户代理仍维护权威股东名册。模拟未披露真实成交量；向投资者开放 Latitude 与技术验证是两步，Nasdaq 目标 2027 年二季度上线，须监管批准——Payward 预期 BNY 与其自身为 Latitude 首批结算对手方。', url: 'https://cantonnews.org/nasdaq-bny-and-payward-test-how-tokenized-shares-could-settle-on-canton' },
         { date: '2026-12-11', tag: '生态', title: 'Chainlink 将标普稳定币锚定评估引入 Canton', body: 'CantonNews（2026-12-11）：Chainlink 于 12 月 9 日通过 DataLink 在 Canton 提供标普全球评级 Stablecoin Stability Assessments，使机构可在结算与监控应用内嵌入五级锚定强度视图，而非仅凭报价。标普框架考察储备质量、资产市场风险、赎回权、二级市场流动性、违约处理与锚定历史；评分为对锚定稳定性的意见，非信用评级或赎回承诺。2025 年 10 月合作先于 Base 上线；新进展面向 Canton 开发者与银行设定最低接受标准。通告未点名已执行特定阈值的机构。', url: 'https://cantonnews.org/chainlink-brings-s-p-s-stablecoin-peg-assessments-to-canton' },
         { date: '2026-12-11', tag: '生态', title: 'Canton 综述：HQLAx 入会、富士通申请运行验证者', body: 'CantonNews（2026-12-11）：HQLAx 与 12 月新成员 Ember Protocol、FTP Tech 一同加入 Canton Foundation——与运营方审批不同。富士通株式会社为九家验证者申请方之一（含 Cyfrin、BLOSAFE），社区审议至 12 月 16 日；五家运营方——Ember、M24 Venture Capital、Meldora、Vygl、Zenyield——已获批准，待主网分配（Ember 同时为新成员与获批运营方）。Tokenomics 委员会 12 月 9 日决议确认 SG-FORGE 稳定币部署里程碑（法兴 SV 计划下）、恢复 OneSwap Sats Terminal 资产转移资格，并给予 Nuxaris 至 12 月 21 日处理 cBNB 流动性。交易与建设动态含 Temple 第二个 cSOL/SBC 市场、Supanova Connect 应用互联，以及 MahaWallet/Rocky 钱包互换扩展——背景为法德联合工作组报告在第 70 页将 Canton 列为机构可控互操作应用范例（无政府部署公告）。', url: 'https://cantonnews.org/canton-roundup-hqlax-joins-the-foundation-and-fujitsu-applies-to-run-a-validator' },
