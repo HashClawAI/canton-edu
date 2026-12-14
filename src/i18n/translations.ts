@@ -327,6 +327,20 @@ export const translations = {
       titlePageSuffix: ' — page {page} of {total}',
       items: [
         {
+          date: '2026-12-13',
+          tag: 'Ecosystem',
+          title: 'Canton roundup – CHYPE, BETH and AAVE face a January 3 deadline for Featured status',
+          body: 'CantonNews (December 13, 2026): CHYPE, BETH and AAVE must meet Featured Asset distribution rules by January 3, 2027 or reapply for status—trading can continue. The Featured App Accountability Committee’s December 10 bulletin (published December 11) adds alternatives: prove $250,000 liquidity on one qualifying venue or $125,000 on each of two; the three-venue route remains. BBNB and RIZE face end-of-December liquidity conditions (BitSafe on Tradecraft/Nuxaris/Cantex; T-RIZE $100k–$150k across Cantex/Tradecraft/Console). KLIA Finance and Fluvia Wallet cleared for an SV vote on basic Featured App status. Mainnet voting cut the minimum governance-lock test transfer to 100 CC (from 10,000 CC) on December 12, all 13 yes, intended temporary for custodian testing. The Foundation proposed removing two SV reward-weight units reserved for Taurus after a missed adoption milestone—30 days to submit evidence.',
+          url: 'https://cantonnews.org/canton-roundup-chype-beth-and-aave-face-a-january-3-deadline-for-featured-status',
+        },
+        {
+          date: '2026-12-13',
+          tag: 'Tokenization',
+          title: 'Canton approves Fairmint’s NFT standard for proof of share ownership',
+          body: 'CantonNews (December 13, 2026): Super Validators approved CIP-0133 on December 8; Fairmint announced December 11. Fairmint TA plans non-transferable digital certificates against its shareholder register so holders can share wallet-based proof with lenders without moving shares. The October-proposed format standardises unique certificates (not fungible shares) under Token Standard patterns; listings stay private unless the registry exposes them. Canton Development Fund voting that closed December 11 backed up to 4.5 million CC for tooling and adoption—roughly two-thirds tied to outside integrations (≥2) and certificates covering ≥18 million shares within nine months. Context: Fairmint’s CEO described moving ~$800 million in customer-equity records from Base to Canton earlier in December; approval does not by itself quantify live wallet users.',
+          url: 'https://cantonnews.org/canton-approves-fairmint-s-nft-standard-for-proof-of-share-ownership',
+        },
+        {
           date: '2026-12-12',
           tag: 'Institutions',
           title: 'What are financial institutions actually gaining from Canton?',
@@ -6046,6 +6060,8 @@ export const translations = {
       paginationNext: '下一页',
       titlePageSuffix: ' — 第 {page} / {total} 页',
       items: [
+        { date: '2026-12-13', tag: '生态', title: 'Canton 综述：CHYPE、BETH、AAVE 须于 1 月 3 日前满足 Featured 资产规则', body: 'CantonNews（2026-12-13）：CHYPE、BETH、AAVE 须在 2027 年 1 月 3 日前满足 Featured 资产分销规则，否则需重新申请 Featured 状态——交易可继续。Featured 应用问责委员会 12 月 10 日公报（11 日发布）新增路径：单一场所示证 25 万美元流动性，或两个场所各 12.5 万美元；原三场所路径仍可用。BBNB 与 RIZE 须在 12 月底前满足流动性条件（BitSafe 于 Tradecraft/Nuxaris/Cantex；T-RIZE 在 Cantex/Tradecraft/Console 合计 10 万–15 万美元）。KLIA Finance 与 Fluvia Wallet 已获准进入 SV 对基础 Featured 应用的表决。主网 12 月 12 日投票将治理锁测试单笔最低额由 1 万 CC 暂降至 100 CC（13 票全赞成），供托管方集成测试，总锁仓义务不变，测试后拟恢复。基金会提议因 Taurus 未达采用里程碑，收回为其预留的两单位 SV 奖励权重——30 日内可提交证据复议。', url: 'https://cantonnews.org/canton-roundup-chype-beth-and-aave-face-a-january-3-deadline-for-featured-status' },
+        { date: '2026-12-13', tag: '代币化', title: 'Canton 批准 Fairmint 股权证明 NFT 标准', body: 'CantonNews（2026-12-13）：Super Validator 于 12 月 8 日批准 CIP-0133，Fairmint 于 11 日宣布。Fairmint TA 计划对其股东名册发行不可转让数字凭证，持有人可向出借方出示钱包内证明，无需转移股份。该格式（10 月提议）在代币标准框架下统一「唯一凭证」与钱包识别规则，默认非公开列表除非登记公开。12 月 11 日结束的 Canton 发展基金表决支持最高 450 万 CC 用于工具与采用——约三分之二与外部集成（≥2 个）及九个月内覆盖 ≥1800 万股凭证挂钩。背景：Fairmint CEO 早在 12 月称约 8 亿美元客户股权记录已从 Base 迁至 Canton；批准本身不等于已量化活跃钱包用户。', url: 'https://cantonnews.org/canton-approves-fairmint-s-nft-standard-for-proof-of-share-ownership' },
         { date: '2026-12-12', tag: '机构', title: '金融机构从 Canton 实际获得什么？', body: 'CantonNews（2026-12-12）：TUNDE 分析区分已展示活动与经独立验证的网络级盈利——Broadridge 在 Canton 上的 DLR 2026 年 3 月称日均回购约 3540 亿美元（非 Canton 全网交易量）；法兴 1000 万美元代币化国债抵押在 Canton 上被接受表明链上转移可入账行系统，未声称已形成规模化回购业务；抵押流动性、日内融资与代币化产品带来运营空间，但若轧差减弱，更快结算可能提高流动性前置需求。Canton 公布的法兴 daylight overdraft 案例早于 DLR 2023 年迁入 Canton。IMF 与 Finadium 提醒代币化市场碎片化及关联方回购集中——证据向好，采用不等于已证实回报。', url: 'https://cantonnews.org/what-are-financial-institutions-actually-gaining-from-canton' },
         { date: '2026-12-12', tag: '生态', title: 'Canton 综述：Modulo 收购 Cansai、Cancore 披露 5000 万 CNRX 池', body: 'CantonNews（2026-12-12）：Modulo 12 月 10 日宣布收购 Tenkai 打造的 iPhone Canton 钱包 Cansai 并将基础设施并入 Modulo——未披露价格、迁移步骤或 Tenkai 本身收购；Cancore 将 Genesis 池定为 5000 万 CNRX（占供应 5%，可扩容），12 月 8 日开放门户供 4 月 7 日至 12 月 8 日主网交易查资格，按周积分分配，兑换率待申领门户公布，快照日未定。Send 邀请早期测试者试用重建的多链应用（Base、Canton、Robinhood），超出既有 Base–Canton 桥；Selay 在钱包内新增 Supanova/OnePump 代币 BLESSAH、YESSAH、JOSE 互换，并保留 OneSwap 支持。', url: 'https://cantonnews.org/canton-roundup-modulo-acquires-cansai-and-cancore-details-its-50-million-cnrx-pool' },
         { date: '2026-12-12', tag: '市场', title: 'REX-Osprey 将 Canton Coin ETF 修正案生效日推迟至 1 月 8 日', body: 'CantonNews（2026-12-12）：ETF Opportunities Trust 12 月 10 日向 SEC 备案，将拟议 REX-Osprey Canton Coin ETF 后生效修正案第 486 号生效日由 2026 年 12 月 11 日推至 2027 年 1 月 8 日——同一注册文书延后 28 天，非交易所上市日或 SEC 批准。信托 2025 年 12 月 1 日提交的链条曾由 11 月 12 日备案设定 2026 年 12 月 11 日；Grayscale 另案 Canton ETF 申请与此无关。', url: 'https://cantonnews.org/rex-osprey-moves-effective-date-for-canton-coin-etf-amendment-to-january-8' },
