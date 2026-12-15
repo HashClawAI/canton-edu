@@ -327,6 +327,34 @@ export const translations = {
       titlePageSuffix: ' — page {page} of {total}',
       items: [
         {
+          date: '2026-12-14',
+          tag: 'Institutions',
+          title: 'Lloyds opens a Canton wallet for clients to buy money market funds',
+          body: 'CantonNews (December 14, 2026): Lloyds Banking Group launched a Canton wallet on December 7 for selected corporate and institutional clients—Canton Network confirmed the deployment. Treasurers can transfer cash from an existing Lloyds account into tokenized deposits in the wallet, then use a connected marketplace to buy or sell tokenized money market fund units with payment and fund legs settling together. Lloyds expects broader business access in 2027; available funds and fees were not disclosed. The bank previously used Canton tokenized sterling deposits in January’s digital gilt purchase with Archax (seller proceeds moved to ordinary accounts), and ran a separate $750,000 USDC Visa pilot on a different rail. Archax is contributing to the new marketplace.',
+          url: 'https://cantonnews.org/lloyds-opens-a-canton-wallet-for-clients-to-buy-money-market-funds',
+        },
+        {
+          date: '2026-12-14',
+          tag: 'Analysis',
+          title: 'What the $398.3 billion on Canton’s RWA.xyz page actually measures',
+          body: 'CantonNews (December 14, 2026): RWA.xyz’s December 14 snapshot showed $398.30 billion in “represented” assets versus roughly $1.17 million classified as distributed (wallet-transferable). The entire represented figure traced to Broadridge’s Distributed Ledger Repo (DLR) on Canton—assets recorded on a shared ledger with transfer restrictions, not broadly movable tokens. Broadridge reported $397 billion average daily DLR volume in November—numerically close but conceptually different from outstanding collateral at a point in time because repo turnover counts repeated trades. Readers comparing networks should align RWA.xyz categories and dates; adding DLR’s platform total to Canton’s network total would double-count the same snapshot.',
+          url: 'https://cantonnews.org/what-the-398-3-billion-on-canton-s-rwa-xyz-page-actually-measures',
+        },
+        {
+          date: '2026-12-14',
+          tag: 'Technology',
+          title: 'Canton roundup – Rome adds a signing option on Ostia and Upflam seeks to open-source SuperScan',
+          body: 'CantonNews (December 14, 2026): Rome’s December 12 Ostia TestNet release lets developers authorize transactions with ML-DSA post-quantum signatures alone via “frame” transactions—separate from Canton’s December 19 MainNet ML-DSA LSU target. Three Canton Development Fund applications filed December 11–12 seek up to 28.35 million CC combined: BitSafe and Digital Asset’s DecMan (16.55 million CC over 14 months) for multi-owner Canton accounts with per-member wallet signing and WalletConnect; Upflam’s SuperScan open-source plan (up to 10.05 million CC) for operator-run explorers on dedicated synchronizers; and Ingest’s reward-and-traffic cost dashboard (1.75 million CC, half milestone-based). All three requests remained open at publication.',
+          url: 'https://cantonnews.org/canton-roundup-rome-adds-a-signing-option-on-ostia-and-upflam-seeks-to-open-source-superscan',
+        },
+        {
+          date: '2026-12-14',
+          tag: 'Markets',
+          title: 'Temple settled nearly 24 million weekend gold and silver trades on Canton',
+          body: 'CantonNews (December 14, 2026): Across 136 days since Temple and Ember’s July 27 eXAU/eXAG listings, CantonNews counted 86,375,409 settled gold and silver trades on Temple—23,989,621 on Saturdays and Sundays (UTC). Weekend days averaged 631,306 trades versus 636,590 on weekdays (~0.8% lower). October alone recorded 40.23 million trades (over half of all weekend volume); November fell 65.8% from October. Gold markets totaled 51,640,701 trades and silver 34,734,708; a separate CBTC/eXAU pair is counted in trade units rather than the ~$673.85 million quoted stablecoin-market volume. Counts reflect settlements, not distinct traders or executable liquidity at any size.',
+          url: 'https://cantonnews.org/temple-settled-nearly-24-million-weekend-gold-and-silver-trades-on-canton',
+        },
+        {
           date: '2026-12-13',
           tag: 'Ecosystem',
           title: 'Canton roundup – CHYPE, BETH and AAVE face a January 3 deadline for Featured status',
@@ -6060,6 +6088,10 @@ export const translations = {
       paginationNext: '下一页',
       titlePageSuffix: ' — 第 {page} / {total} 页',
       items: [
+        { date: '2026-12-14', tag: '机构', title: 'Lloyds 为客户开通 Canton 钱包，可购买货币市场基金', body: 'CantonNews（2026-12-14）：劳埃德银行集团 12 月 7 日为部分企业与机构客户上线 Canton 钱包——Canton Network 确认部署。财务负责人可将现有劳埃德账户资金转入钱包中的代币化存款，再经连接的市场买卖代币化货币市场基金份额，资金支付与基金份额同步交割。银行计划 2027 年扩大企业接入；可用基金清单与费用未披露。劳埃德此前在 1 月数字国债购买中在 Canton 发行代币化英镑存款并与 Archax 成交（卖方 proceeds 转入普通账户），另曾开展 75 万美元 USDC 的 Visa 试点且结算轨道不同。Archax 亦参与新市场建设。', url: 'https://cantonnews.org/lloyds-opens-a-canton-wallet-for-clients-to-buy-money-market-funds' },
+        { date: '2026-12-14', tag: '分析', title: 'Canton 在 RWA.xyz 上 3983 亿美元「代表资产」究竟统计什么', body: 'CantonNews（2026-12-14）：RWA.xyz 12 月 14 日快照显示 Canton「代表资产」约 3983 亿美元，而可钱包转移的「分布式资产」仅约 117 万美元。代表资产全额指向 Broadridge 在 Canton 上的分布式账本回购（DLR）——在共享账本记账但转账受限，非广泛可流通代币。Broadridge 称 11 月 DLR 日均成交量约 3970 亿美元——数字接近但含义不同于某一时点抵押品存量，因回购周转重复计入成交。跨网络比较须对齐 RWA.xyz 分类与日期；将 DLR 平台数与 Canton 网络数相加会重复统计同一快照。', url: 'https://cantonnews.org/what-the-398-3-billion-on-canton-s-rwa-xyz-page-actually-measures' },
+        { date: '2026-12-14', tag: '技术', title: 'Canton 综述：Rome 在 Ostia 新增签名选项、Upflam 拟开源 SuperScan', body: 'CantonNews（2026-12-14）：Rome 12 月 12 日 Ostia 测试网版本允许开发者仅用 ML-DSA 后量子签名通过「frame」交易授权操作——与 Canton 12 月 19 日主网 ML-DSA LSU 里程碑分开。三份 12 月 11–12 日提交的发展基金申请合计最高 2835 万 CC：BitSafe 与 Digital Asset 的 DecMan（14 个月 1655 万 CC）支持多所有者 Canton 账户、各成员钱包签名与 WalletConnect；Upflam 将 SuperScan 开源（最高 1005 万 CC）供专用同步器运营方自建浏览器；Ingest 奖励与流量成本仪表盘（175 万 CC，一半与采用挂钩）。发稿时三项申请均仍开放。', url: 'https://cantonnews.org/canton-roundup-rome-adds-a-signing-option-on-ostia-and-upflam-seeks-to-open-source-superscan' },
+        { date: '2026-12-14', tag: '市场', title: 'Temple 在 Canton 周末结算近 2400 万笔金银交易', body: 'CantonNews（2026-12-14）：自 7 月 27 日 Temple 与 Ember 上线 eXAU/eXAG 起 136 天内，CantonNews 统计 Temple 上金银结算 8637.5409 万笔——其中周六日（UTC）2398.9621 万笔。周末日均约 63.13 万笔，工作日约 63.66 万笔（约低 0.8%）。仅 10 月即有 4023 万笔（占全部周末活动过半）；11 月较 10 月降 65.8%。黄金市场合计 5164.0701 万笔、白银 3473.4708 万笔；另有 CBTC/eXAU 对按成交笔数计，与稳定币计价市场约 6.7385 亿美元报价量分开。笔数为结算次数，不代表独立交易者数或任意规模的即时流动性。', url: 'https://cantonnews.org/temple-settled-nearly-24-million-weekend-gold-and-silver-trades-on-canton' },
         { date: '2026-12-13', tag: '生态', title: 'Canton 综述：CHYPE、BETH、AAVE 须于 1 月 3 日前满足 Featured 资产规则', body: 'CantonNews（2026-12-13）：CHYPE、BETH、AAVE 须在 2027 年 1 月 3 日前满足 Featured 资产分销规则，否则需重新申请 Featured 状态——交易可继续。Featured 应用问责委员会 12 月 10 日公报（11 日发布）新增路径：单一场所示证 25 万美元流动性，或两个场所各 12.5 万美元；原三场所路径仍可用。BBNB 与 RIZE 须在 12 月底前满足流动性条件（BitSafe 于 Tradecraft/Nuxaris/Cantex；T-RIZE 在 Cantex/Tradecraft/Console 合计 10 万–15 万美元）。KLIA Finance 与 Fluvia Wallet 已获准进入 SV 对基础 Featured 应用的表决。主网 12 月 12 日投票将治理锁测试单笔最低额由 1 万 CC 暂降至 100 CC（13 票全赞成），供托管方集成测试，总锁仓义务不变，测试后拟恢复。基金会提议因 Taurus 未达采用里程碑，收回为其预留的两单位 SV 奖励权重——30 日内可提交证据复议。', url: 'https://cantonnews.org/canton-roundup-chype-beth-and-aave-face-a-january-3-deadline-for-featured-status' },
         { date: '2026-12-13', tag: '代币化', title: 'Canton 批准 Fairmint 股权证明 NFT 标准', body: 'CantonNews（2026-12-13）：Super Validator 于 12 月 8 日批准 CIP-0133，Fairmint 于 11 日宣布。Fairmint TA 计划对其股东名册发行不可转让数字凭证，持有人可向出借方出示钱包内证明，无需转移股份。该格式（10 月提议）在代币标准框架下统一「唯一凭证」与钱包识别规则，默认非公开列表除非登记公开。12 月 11 日结束的 Canton 发展基金表决支持最高 450 万 CC 用于工具与采用——约三分之二与外部集成（≥2 个）及九个月内覆盖 ≥1800 万股凭证挂钩。背景：Fairmint CEO 早在 12 月称约 8 亿美元客户股权记录已从 Base 迁至 Canton；批准本身不等于已量化活跃钱包用户。', url: 'https://cantonnews.org/canton-approves-fairmint-s-nft-standard-for-proof-of-share-ownership' },
         { date: '2026-12-12', tag: '机构', title: '金融机构从 Canton 实际获得什么？', body: 'CantonNews（2026-12-12）：TUNDE 分析区分已展示活动与经独立验证的网络级盈利——Broadridge 在 Canton 上的 DLR 2026 年 3 月称日均回购约 3540 亿美元（非 Canton 全网交易量）；法兴 1000 万美元代币化国债抵押在 Canton 上被接受表明链上转移可入账行系统，未声称已形成规模化回购业务；抵押流动性、日内融资与代币化产品带来运营空间，但若轧差减弱，更快结算可能提高流动性前置需求。Canton 公布的法兴 daylight overdraft 案例早于 DLR 2023 年迁入 Canton。IMF 与 Finadium 提醒代币化市场碎片化及关联方回购集中——证据向好，采用不等于已证实回报。', url: 'https://cantonnews.org/what-are-financial-institutions-actually-gaining-from-canton' },
