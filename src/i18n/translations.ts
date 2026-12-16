@@ -327,6 +327,41 @@ export const translations = {
       titlePageSuffix: ' — page {page} of {total}',
       items: [
         {
+          date: '2026-12-15',
+          tag: 'Institutions',
+          title: 'Canton weekly recap – Nasdaq tests share settlement, CCIL chooses Canton and HSBC joins a securities loan',
+          body: 'CantonNews (December 15, 2026): Week of December 7–13—HQLAx settled its first securities loan on Canton with HSBC participating as tokenized collateral and Treasury legs exchanged atomically; Nasdaq, BNY and Payward simulated same-day tokenized share settlement for a custodian test tied to Nasdaq Latitude plans without committing live venue rails; CCIL chose Canton with Digital Asset for Indian digital-asset settlement alongside existing government securities, FX, derivatives and money-market infrastructure. Lloyds’ Canton wallet and LSEG–Broadridge repo deposit links carried over from the week; Tokenomics confirmed SG-FORGE’s stablecoin milestone and Chainlink brought S&P Global Ratings peg risk to Canton apps. Canton Venues logged $130.05 million spot across Temple, Kora, Cantex and Rocky (down 16.3%), Temple 69.5%; comparison excludes the fifth venue and OneSwap/perps. Separate notes: validator slashing for broken lock commitments and Goldman Sachs reward-weight plan advanced in governance threads cited in the recap.',
+          url: 'https://cantonnews.org/canton-weekly-recap-nasdaq-tests-share-settlement-ccil-chooses-canton-and-hsbc-joins-a-securities-loan',
+        },
+        {
+          date: '2026-12-15',
+          tag: 'Ecosystem',
+          title: 'Canton roundup – Digital Asset seeks 24.3 million CC and The Hub introduces two leagues',
+          body: 'CantonNews (December 15, 2026): Digital Asset requested 24.3 million CC over eleven months to make multi-synchronizer applications routine—14.58 million CC across four early milestones, with the final 9.72 million CC (40%) contingent on two Featured Apps live on mainnet using multiple synchronizers by November 2027; fund approval pending. The Hub split league scoring into Trading League (volume) and Holders League (ticket holding); Cantumi added OneSwap on December 12 and PartyLayer’s December 13 release lets apps resolve wallet acknowledgements before finality plus reopen blocked wallet windows in React integrations. Silvana added P-384 signing for new agents and ML-DSA-65 prep; Bitget reopened CC deposits/withdrawals December 13; Ekiden reopened new V1 registrations. Kyoto Netsujo seeks 30,000 CC for a bilingual Daml onboarding study; DecMan entered the voting queue and Concordia filed milestone five—payments not implied.',
+          url: 'https://cantonnews.org/canton-roundup-digital-asset-seeks-24-3-million-cc-and-the-hub-introduces-two-leagues',
+        },
+        {
+          date: '2026-12-15',
+          tag: 'Markets',
+          title: 'Supanova passes 100,000 trades on Canton after its busiest week',
+          body: 'CantonNews (December 15, 2026): Supanova crossed 100,000 trades by 05:32 UTC December 14 (102,251 by 12:13 UTC). The week of December 7–13 recorded 41,532 trades on 115 launches—highest weekly count in Supanova’s six full weeks of data despite fewer launches than November’s peak week (25,999 trades on 350 launches). Volume reached 25.80 million CC versus 4.03 million CC the prior week; average trade size rose ~64% to about 621 CC from ~378 CC (large orders can skew averages). A separate competition reported $835,515 volume with pre-reward trade checks; pairing memecoins with Edel tokenized stocks added new swap routes without a pair-level breakdown in the weekly totals.',
+          url: 'https://cantonnews.org/supanova-passes-100-000-trades-on-canton-after-its-busiest-week',
+        },
+        {
+          date: '2026-12-15',
+          tag: 'Analysis',
+          title: 'Canton DeFi TVL rose 61.3% in three months. How much came from Temple?',
+          body: 'CantonNews (December 15, 2026): DefiLlama daily readings show Canton DeFi TVL rising from $8.28 million on September 12, 2026 to $13.35 million on December 12 (+61.3%); Temple added about $3.04 million of the $5.07 million gain while its network share fell from 68.9% to 65.5% as Alpend (series from September 26) and Tradecraft (from October 28) entered the tracker—together $2.93 million on December 12 (~22%). Network TVL peaked at $13.95 million on October 28; Temple-and-Cantex-only comparison rose 29.1% ($8.06 million to $9.41 million combined) as Cantex fell ~$691k. TVL moves with deposits, withdrawals, token prices and coverage changes; weekend trade counts (e.g. Temple metals) need not move Monday balances.',
+          url: 'https://cantonnews.org/canton-defi-tvl-rose-61-3-in-three-months-how-much-came-from-temple',
+        },
+        {
+          date: '2026-12-15',
+          tag: 'Ecosystem',
+          title: 'Canborsa DEX launches Santa’s Perp Rally with $1,750 in trading rewards',
+          body: 'CantonNews (December 15, 2026): Canborsa announced Santa’s Perp Rally, a December 16–26, 2026 perpetual trading campaign with $1,750 in USDT and community tokens—$1,500 for the top ten by volume ($1,000 USDT plus $500 in ambassador tokens YESSAH and HAPPY) and $25 USDT daily raffles ($250 total). Traders may use any supported collateral across Canborsa’s crypto, commodity, index and pre-IPO perp markets (price exposure, not underlying ownership). Progress tracking: points.canborsa.com/rally. Editorial byline from Canborsa content lead; rewards and eligibility per Canborsa terms.',
+          url: 'https://cantonnews.org/canborsa-dex-launches-santa-s-perp-rally-with-1-750-in-trading-rewards',
+        },
+        {
           date: '2026-12-14',
           tag: 'Institutions',
           title: 'Lloyds opens a Canton wallet for clients to buy money market funds',
@@ -6088,6 +6123,11 @@ export const translations = {
       paginationNext: '下一页',
       titlePageSuffix: ' — 第 {page} / {total} 页',
       items: [
+        { date: '2026-12-15', tag: '机构', title: 'Canton 周报：Nasdaq 测试股份结算、CCIL 选用 Canton、汇丰参与证券借贷', body: 'CantonNews（2026-12-15）：12 月 7–13 日当周——HQLAx 在 Canton 完成首笔证券借贷结算，汇丰参与，代币化抵押品与国债腿原子交换；Nasdaq、BNY 与 Payward 模拟托管人同日代币化股份结算测试，与 Latitude 交易场所规划相关但未承诺上线轨道；印度 CCIL 选定与 Digital Asset 在 Canton 上建设数字资产结算，与现有国债、外汇、衍生品与货币市场基础设施并行。劳埃德 Canton 钱包与 LSEG–Broadridge 回购存款通道延续上周叙事；代币经济委员会确认 SG-FORGE 稳定币里程碑，Chainlink 将标普全球评级锚定风险引入 Canton 应用。Canton Venues 四场所现货 1.3005 亿美元（降 16.3%），Temple 占 69.5%；统计不含第五场所与 OneSwap/永续。治理线索另包括锁仓违约的验证者罚则与高盛奖励权重方案进展。', url: 'https://cantonnews.org/canton-weekly-recap-nasdaq-tests-share-settlement-ccil-chooses-canton-and-hsbc-joins-a-securities-loan' },
+        { date: '2026-12-15', tag: '生态', title: 'Canton 综述：Digital Asset 申请 2430 万 CC、The Hub 推出双联赛', body: 'CantonNews（2026-12-15）：Digital Asset 申请 11 个月共 2430 万 CC，使多同步器应用可日常运行——前四个里程碑 1458 万 CC，最终 972 万 CC（40%）取决于 2027 年 11 月前两个使用多同步器的 Featured 应用在主网上线；基金尚未批准。The Hub 将联赛拆为交易量联赛与持票人联赛；Cantumi 于 12 月 12 日支持 OneSwap，PartyLayer 12 月 13 日更新让应用在钱包仅回执时查询最终结果，React 集成可重开被浏览器拦截的钱包窗口。Silvana 为新代理增加 P-384 签名并准备 ML-DSA-65；Bitget 于 12 月 13 日恢复 CC 充提；Ekiden 重开 V1 新用户注册。京都 Netsujo 申请 3 万 CC 做双语 Daml 入门对照实验；DecMan 进入投票队列，Concordia 提交第五里程碑——不代表已拨款。', url: 'https://cantonnews.org/canton-roundup-digital-asset-seeks-24-3-million-cc-and-the-hub-introduces-two-leagues' },
+        { date: '2026-12-15', tag: '市场', title: 'Supanova 在 Canton 成交突破 10 万笔，创迄今最忙一周', body: 'CantonNews（2026-12-15）：Supanova 于 12 月 14 日 05:32 UTC 突破 10 万笔成交（12:13 UTC 达 102,251）。12 月 7–13 日当周 41,532 笔成交、115 次发行——为 Supanova 有完整六周数据中最高周成交，尽管发行数少于 11 月 peak 周（350 次发行、25,999 笔）。当周成交量 2580 万 CC，前一周 403 万 CC；笔均规模由约 378 CC 升至约 621 CC（大涨约 64%，大单可拉高均值）。另有一项竞赛报 83.5515 万美元成交量且发奖前核验成交；memecoin 与 Edel 代币化股票配对提供新兑换路径，周报未拆分各对贡献。', url: 'https://cantonnews.org/supanova-passes-100-000-trades-on-canton-after-its-busiest-week' },
+        { date: '2026-12-15', tag: '分析', title: 'Canton DeFi TVL 三个月涨 61.3%，Temple 贡献多少？', body: 'CantonNews（2026-12-15）：DefiLlama 日度数据显示 Canton DeFi TVL 由 2026 年 9 月 12 日 828 万美元升至 12 月 12 日 1335 万美元（+61.3%）；Temple 约占 507 万美元净增中的 304 万美元，网络占比却由 68.9% 降至 65.5%，因 Alpend（序列自 9 月 26 日）与 Tradecraft（自 10 月 28 日）纳入跟踪——二者 12 月 12 日合计 293 万美元（约 22%）。全网 TVL 于 10 月 28 日 peak 1395 万美元；仅计 Temple+Cantex 的组合涨 29.1%（806 万至 941 万美元），Cantex 降约 69.1 万美元。TVL 随存取款、币价与覆盖范围变化；周末成交笔数（如 Temple 贵金属）不一定抬高周一余额。', url: 'https://cantonnews.org/canton-defi-tvl-rose-61-3-in-three-months-how-much-came-from-temple' },
+        { date: '2026-12-15', tag: '生态', title: 'Canborsa DEX 推出 Santa’s Perp Rally，1750 美元交易奖励', body: 'CantonNews（2026-12-15）：Canborsa 宣布 Santa’s Perp Rally（2026 年 12 月 16–26 日永续交易赛），奖池合计 1750 美元 USDT 及社区代币——按成交量前十共享 1500 美元（1000 美元 USDT 加 500 美元大使代币 YESSAH、HAPPY），另每日 25 美元 USDT 抽奖共 250 美元。参与者可用任意支持抵押品交易 Canborsa 加密、商品、指数与 pre-IPO 永续（价格敞口，非标的所有权）。进度见 points.canborsa.com/rally。稿源为 Canborsa 内容负责人；奖励与资格以 Canborsa 条款为准。', url: 'https://cantonnews.org/canborsa-dex-launches-santa-s-perp-rally-with-1-750-in-trading-rewards' },
         { date: '2026-12-14', tag: '机构', title: 'Lloyds 为客户开通 Canton 钱包，可购买货币市场基金', body: 'CantonNews（2026-12-14）：劳埃德银行集团 12 月 7 日为部分企业与机构客户上线 Canton 钱包——Canton Network 确认部署。财务负责人可将现有劳埃德账户资金转入钱包中的代币化存款，再经连接的市场买卖代币化货币市场基金份额，资金支付与基金份额同步交割。银行计划 2027 年扩大企业接入；可用基金清单与费用未披露。劳埃德此前在 1 月数字国债购买中在 Canton 发行代币化英镑存款并与 Archax 成交（卖方 proceeds 转入普通账户），另曾开展 75 万美元 USDC 的 Visa 试点且结算轨道不同。Archax 亦参与新市场建设。', url: 'https://cantonnews.org/lloyds-opens-a-canton-wallet-for-clients-to-buy-money-market-funds' },
         { date: '2026-12-14', tag: '分析', title: 'Canton 在 RWA.xyz 上 3983 亿美元「代表资产」究竟统计什么', body: 'CantonNews（2026-12-14）：RWA.xyz 12 月 14 日快照显示 Canton「代表资产」约 3983 亿美元，而可钱包转移的「分布式资产」仅约 117 万美元。代表资产全额指向 Broadridge 在 Canton 上的分布式账本回购（DLR）——在共享账本记账但转账受限，非广泛可流通代币。Broadridge 称 11 月 DLR 日均成交量约 3970 亿美元——数字接近但含义不同于某一时点抵押品存量，因回购周转重复计入成交。跨网络比较须对齐 RWA.xyz 分类与日期；将 DLR 平台数与 Canton 网络数相加会重复统计同一快照。', url: 'https://cantonnews.org/what-the-398-3-billion-on-canton-s-rwa-xyz-page-actually-measures' },
         { date: '2026-12-14', tag: '技术', title: 'Canton 综述：Rome 在 Ostia 新增签名选项、Upflam 拟开源 SuperScan', body: 'CantonNews（2026-12-14）：Rome 12 月 12 日 Ostia 测试网版本允许开发者仅用 ML-DSA 后量子签名通过「frame」交易授权操作——与 Canton 12 月 19 日主网 ML-DSA LSU 里程碑分开。三份 12 月 11–12 日提交的发展基金申请合计最高 2835 万 CC：BitSafe 与 Digital Asset 的 DecMan（14 个月 1655 万 CC）支持多所有者 Canton 账户、各成员钱包签名与 WalletConnect；Upflam 将 SuperScan 开源（最高 1005 万 CC）供专用同步器运营方自建浏览器；Ingest 奖励与流量成本仪表盘（175 万 CC，一半与采用挂钩）。发稿时三项申请均仍开放。', url: 'https://cantonnews.org/canton-roundup-rome-adds-a-signing-option-on-ostia-and-upflam-seeks-to-open-source-superscan' },
