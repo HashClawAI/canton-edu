@@ -327,6 +327,27 @@ export const translations = {
       titlePageSuffix: ' — page {page} of {total}',
       items: [
         {
+          date: '2026-12-21',
+          tag: 'Institutions',
+          title: 'When Canton Speaks, the Future Follows.',
+          body: 'CantonNews (December 21, 2026): A Joseph Razo editorial ties three December upgrades—Loop Earn via Alpend for confidential CC and USDCx lending (December 18 launch, 10,000 CC deposit incentive through December 23), Zenith EVM migration to Canton TestNet with chain ID 936486 for atomic Solidity-and-Daml flows, and December 19 MainNet ML-DSA-65 activation eleven days after the NSA advisory—to expanding CC utility and institutional credibility. The piece frames opt-in post-quantum signing as wallet-dependent and notes Zenith MainNet and a planned Solana VM remain ahead.',
+          url: 'https://cantonnews.org/when-canton-speaks-the-future-follows',
+        },
+        {
+          date: '2026-12-21',
+          tag: 'Ecosystem',
+          title: 'Canton roundup – Edel switches to post-quantum signing and Rapid Chain adds QR invoices',
+          body: 'CantonNews (December 21, 2026): Edel Finance says it adopted ML-DSA-65 signing December 19 for parent orders and each partial fill once Canton enabled post-quantum keys—wallet and validator both must support the method for end-to-end protection. Rapid Chain’s Rapid Canton Hub lets merchants invoice in CC or USDCx via link or QR with receipt references tied to on-ledger payments and optional Canton party ID linkage to Rapid Chain addresses. Modulo added Ember Protocol eXAU and eXAG send/hold December 18. Hawkrel’s ARU team separately proposes reserve-attested mint caps (copper testnet example) and seeks a committee sponsor before a ~$260,000 development-fund style request.',
+          url: 'https://cantonnews.org/canton-roundup-edel-switches-to-post-quantum-signing-and-rapid-chain-adds-qr-invoices',
+        },
+        {
+          date: '2026-12-21',
+          tag: 'Institutions',
+          title: 'DWS plans to issue euro money market fund shares on Canton and Stellar',
+          body: 'CantonNews (December 21, 2026): Deutsche Asset Management (DWS) announced December 18 that Luxembourg approved DWS Tokenized, an umbrella for the DWS Tokenized Euro Short-Term Money Market Fund—its first tokenized money market vehicle planned on Canton and Stellar with State Street as digital transfer agent, custodian and wallet operator targeting ~€1 per share and possible daily income as additional units. Eligible institutions could get same-day subscribe/redeem subject to cut-offs; transfers between approved wallets move units separately from cash redemption. Launch size, network split and any Lloyds distribution link were not disclosed; DWS also raised possible future collateral use for the shares.',
+          url: 'https://cantonnews.org/dws-plans-to-issue-euro-money-market-fund-shares-on-canton-and-stellar',
+        },
+        {
           date: '2026-12-20',
           tag: 'Markets',
           title: 'Loop Wallet adds native USDC on Canton. What happens to USDCx?',
@@ -6235,6 +6256,9 @@ export const translations = {
       paginationNext: '下一页',
       titlePageSuffix: ' — 第 {page} / {total} 页',
       items: [
+        { date: '2026-12-21', tag: '机构', title: '当 Canton 发声，未来随之而动', body: 'CantonNews（2026-12-21）：Joseph Razo 评论文将三项 12 月升级——经 Alpend 的 Loop Earn 机密借贷（12 月 18 日上线、12 月 23 日前符合条件的存入可分享 1 万 CC 激励）、Zenith EVM 迁至 Canton TestNet（链 ID 936486，支持 Solidity 与 Daml 原子组合）、以及 NSA 咨询 11 天后 12 月 19 日主网启用 ML-DSA-65——与扩展 CC 实用性与机构公信力相联系。文章强调后量子签名属自愿迁移且取决于钱包支持，Zenith 主网与规划中的 Solana VM 仍在前方。', url: 'https://cantonnews.org/when-canton-speaks-the-future-follows' },
+        { date: '2026-12-21', tag: '生态', title: 'Canton 综述：Edel 切换后量子签名，Rapid Chain 支持二维码发票', body: 'CantonNews（2026-12-21）：Edel Finance 称在 Canton 启用后量子密钥后于 12 月 19 日为母单与每笔部分成交采用 ML-DSA-65 签名——钱包与验证者均须支持方可端到端生效。Rapid Chain 的 Rapid Canton Hub 让商户以 CC 或 USDCx 开链接或二维码发票，收据引用可对账链上支付，并可将 Canton party ID 关联至 Rapid Chain 地址。Modulo 于 12 月 18 日新增 Ember Protocol 的 eXAU、eXAG 持有与发送。Hawkrel 的 ARU 团队另提议经储备证明限制增发（铜代币测试网示例），在提交约 26 万美元量级资助请求前仍须委员会 sponsor。', url: 'https://cantonnews.org/canton-roundup-edel-switches-to-post-quantum-signing-and-rapid-chain-adds-qr-invoices' },
+        { date: '2026-12-21', tag: '机构', title: 'DWS 计划在 Canton 与 Stellar 发行欧元货币市场基金份额', body: 'CantonNews（2026-12-21）：德意志资产管理公司（DWS）12 月 18 日宣布卢森堡批准 DWS Tokenized 伞形结构，旗下首只基金为 DWS Tokenized Euro Short-Term Money Market Fund——首只代币化货币市场基金拟在 Canton 与 Stellar 发行，State Street 担任数字过户代理、托管与投资人钱包运营方，目标约每份 1 欧元并可能以增发份额形式每日分配收益。符合条件的机构或在截止前同日申购赎回；核准钱包间转让仅转移份额，与兑回现金分开。基金规模、两链份额分配及是否与劳埃德分发挂钩均未披露；DWS 亦提及份额未来或可作抵押品。', url: 'https://cantonnews.org/dws-plans-to-issue-euro-money-market-fund-shares-on-canton-and-stellar' },
         { date: '2026-12-20', tag: '市场', title: 'Loop 钱包支持 Canton 原生 USDC：USDCx 会怎样？', body: 'CantonNews（2026-12-20）：Loop 钱包自 12 月 19 日起支持持有、发送与接收 Circle 在 Canton 上发行的原生 USDC，与既有 USDCx 余额并存——Loop 内或 Loop Earn（Alpend 金库）中的 USDCx 仍为 USDCx。接收 Circle Mint 付款须使用 USDC 并开启自动接收 utility 转账；Earn 存入仍须 USDCx；CC/USDC 与 CC/USDCx 交易对使用不同美元侧余额。原生 USDC 由 Circle 直接在 Canton 发行，USDCx 则经以太坊 xReserve 存入后铸造——在各类应用中不可互换。Temple Digital 称 12 月 18 日将把 USDCx 市场迁至原生 USDC；CantonNews 于 12 月 20 日 11:51 UTC 查阅 Temple 公开行情，七个资产相对 USDCx 有 24 小时成交量、相对 USDC 均为零——显示迁移在公开数据中或尚未完成。', url: 'https://cantonnews.org/loop-wallet-adds-native-usdc-on-canton-what-happens-to-usdcx' },
         { date: '2026-12-20', tag: '技术', title: 'Canton 综述：Super Validator 13–0 通过后量子签名升级', body: 'CantonNews（2026-12-20）：13 名 Super Validator 于 12 月 18 日一致表决启用 ML-DSA-65 生产签名——变更在 12 月 19 日 14:00 UTC 主网 LSU 前生效。CCTools 显示 12 月 19 日近七日有活动的 731 名验证者中 691 名上报 Splice 0.10.6 及以上（40 名仍报旧版）；追踪器衡量上报版本，不保证切换时刻在线。低于 0.10.6 的节点将按基金会指引停机直至升级；切换后短期内公开状态仍显示配置 8 为当前——确切切换时刻未确认。钱包用户须托管方支持方可选用后量子签名。另两次 12 月 18 日表决（各 12 票赞成、1 人未投）修正 CIP-0104 流量奖励试运行在网络规则中的位置并撤销错误设置；Tokenomics 尚未设定奖励发放启用时间。委员会亦更正 Featured Apps 名单，加入 Excellar 的 USDXLR。', url: 'https://cantonnews.org/canton-roundup-super-validators-back-post-quantum-signing-upgrade-13-0' },
         { date: '2026-12-20', tag: '技术', title: 'Canton 开发者综述：double jump.tokyo 申请 900 万 CC 建设审计证据格式', body: 'CantonNews（2026-12-20）：double jump.tokyo 于 12 月 18 日向 Canton 发展基金申请 900 万 CC，与 Obsidian Systems 共同定义 Canton Evidence Record——可携式文件供审计方在获准数据源上核对资产、金额、对手方与时间戳，并标出节点无法提供历史时的缺口（两种不同活动路径可呈现相同期末余额）。获批后约七个月：504 万 CC 用于评审、规范与工作软件并按阶段验收；396 万 CC（44%）与里程碑挂钩——须持牌审计机构书面认定记录适合既定用途，且两名与申请人无关联的 Canton 参与方产出通过测试的记录（持股 Super Validator 仅同意审阅格式本身）。同周开发者动态：开源 CantonGrid 将授权可见的合约历史存入 PostgreSQL 并提供 TypeScript 工具包（仓库称 TestNet/主网生产用途未验证）；另有一项 1.2 万 CC 培训申请模拟共享节点在各方流量限额下仍拒绝 25 CC 交易的情形。', url: 'https://cantonnews.org/canton-developer-roundup-double-jump-tokyo-seeks-9-million-cc-for-audit-records' },
