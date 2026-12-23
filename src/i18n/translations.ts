@@ -327,6 +327,27 @@ export const translations = {
       titlePageSuffix: ' — page {page} of {total}',
       items: [
         {
+          date: '2026-12-22',
+          tag: 'Ecosystem',
+          title: 'Canton weekly recap – Native USDC goes live and Temple tops $104 million in spot trading',
+          body: 'CantonNews (December 22, 2026): The week ending December 20 saw Loop Wallet add native Circle USDC while existing USDCx balances remain, with Loop Earn still listing USDCx for Alpend deposits and Circle Mint payouts requiring USDC preapprovals and payment IDs. Four trading venues—Temple, Cantex, Rocky, and Tradecraft—recorded $115.44 million in spot volume; Temple accounted for $104.11 million (90.2%), with Cantex at $7.61 million (Kora, Edel, and perps excluded). Supanova logged 70,251 trades versus 41,532 the prior week but only 15.44 million CC notional (average 220 CC per trade). OneSwap and Cantex announced swaps inside Fluvia; on Kora, trUSD trades against CBTC, eXAU, or USDCx. Greywick launched cLTC with Luxxfolio liquidity. Governance notes: all 13 Super Validators approved the Goldman Sachs reward-weight plan on December 17, and the Development Fund approved up to 15 million CC for Universal Burn phase one.',
+          url: 'https://cantonnews.org/canton-weekly-recap-native-usdc-goes-live-and-temple-tops-104-million-in-spot-trading',
+        },
+        {
+          date: '2026-12-22',
+          tag: 'Technology',
+          title: 'Canton roundup – Why two grant requests fell short with no votes against',
+          body: 'CantonNews (December 22, 2026): Two Canton Development Fund ballots closed December 20 with zero votes against yet below the 51% support threshold—HyprEarn’s 3 million CC request drew two of five eligible votes (40%), and C7’s 4 million CC maintenance proposal received no votes. HyprEarn sought rules that separate a vault manager’s investment choice from approval to raise per-strategy limits, building on Mystic Finance’s October-approved deposit/withdrawal interface. C7 maintains three open-source TypeScript tools (ledger connector, React subscription helper, generated Daml bindings) and proposed tying half of funding to adoption. Both teams had failed November ballots reopened on November 29. Separately, independent developer Ashiq Hussain Mir submitted a 100,000 CC Daml Authorization Regression Kit to catch unintended permission changes—30 test cases across three workflows pending fund sponsorship.',
+          url: 'https://cantonnews.org/canton-roundup-why-two-grant-requests-fell-short-with-no-votes-against',
+        },
+        {
+          date: '2026-12-22',
+          tag: 'Institutions',
+          title: 'DSRV and Doppler Finance to build post-issuance RWA infrastructure on Canton',
+          body: 'The Herald Business (December 23, 2026): South Korean blockchain infrastructure firm DSRV and tokenization specialist Doppler Finance announced a joint effort to operate real-world-asset products on Canton beyond issuance—covering investor onboarding, KYC/KYB, deposits and redemptions, accounting, settlement, custodian data integration, and monitoring. DSRV will supply custody and key-management infrastructure aligned with institutional security and reporting standards; securities-classified tokens and underlying assets remain with licensed custodians while DSRV provides technical rails. Doppler Finance builds the operational layer institutions need after tokenized products launch. The partners also aim to verify privacy-preserving transaction disclosure suitable for regulated on-chain finance.',
+          url: 'https://biz.heraldcorp.com/article/10977888',
+        },
+        {
           date: '2026-12-21',
           tag: 'Institutions',
           title: 'When Canton Speaks, the Future Follows.',
@@ -6256,6 +6277,9 @@ export const translations = {
       paginationNext: '下一页',
       titlePageSuffix: ' — 第 {page} / {total} 页',
       items: [
+        { date: '2026-12-22', tag: '生态', title: 'Canton 周报：原生 USDC 上线，Temple 现货交易逾 1.04 亿美元', body: 'CantonNews（2026-12-22）：截至 12 月 20 日当周，Loop 钱包新增 Circle 原生 USDC，USDCx 余额保留，Loop Earn 仍列 USDCx 供 Alpend 存入，Circle Mint 付款须 USDC preapproval 与 payment ID。四家交易场所——Temple、Cantex、Rocky、Tradecraft——现货成交额 1.1544 亿美元；Temple 占 1.0411 亿（90.2%），Cantex 761 万（未计 Kora、Edel 与永续）。Supanova 成交 70,251 笔（前周 41,532 笔），名义仅 1544 万 CC（笔均 220 CC）。OneSwap 与 Cantex 宣布 Fluvia 内互换；Kora 上 trUSD 可兑 CBTC、eXAU 或 USDCx。Greywick 在 Luxxfolio 流动性支持下推出 cLTC。治理：13 名 Super Validator 于 12 月 17 日批准高盛奖励权重方案；发展基金批准至多 1500 万 CC 用于 Universal Burn 第一阶段。', url: 'https://cantonnews.org/canton-weekly-recap-native-usdc-goes-live-and-temple-tops-104-million-in-spot-trading' },
+        { date: '2026-12-22', tag: '技术', title: 'Canton 综述：两笔资助申请零反对票仍因未达门槛未通过', body: 'CantonNews（2026-12-22）：Canton 发展基金 12 月 20 日关闭两笔投票，反对票为零均未达 51%——HyprEarn 申请 300 万 CC，五名合格选民中仅两人投票（40%）；C7 申请 400 万 CC 用于一年 TypeScript 开发者工具维护，无人投票。HyprEarn 提议将金库经理投资策略与提高单策略上限的审批分离，承接 Mystic Finance 10 月获批的存取接口。C7 维护三款开源工具（账本连接器、React 订阅辅助、Daml 生成绑定）并拟将一半资金与采用挂钩。两队 11 月未过的投票于 11 月 29 日重开。另：独立开发者 Ashiq Hussain Mir 提交 10 万 CC 的 Daml 授权回归测试套件，拟用 30 个用例捕捉权限意外变更，尚待基金 sponsor。', url: 'https://cantonnews.org/canton-roundup-why-two-grant-requests-fell-short-with-no-votes-against' },
+        { date: '2026-12-22', tag: '机构', title: 'DSRV 与 Doppler Finance 将共建 Canton 上 RWA 发行后运营基础设施', body: 'Herald Business（2026-12-23）：韩国区块链基础设施公司 DSRV 与代币化机构 Doppler Finance 宣布在 Canton 上联合建设 RWA 能力，重心从发行延伸至发行后运营——含投资人准入、KYC/KYB、申购赎回、会计、结算、托管数据对接与监控。DSRV 提供符合机构安全与报告标准的托管与密钥管理基础设施；证券类代币与底层资产仍由持牌托管人持有，DSRV 提供技术通道。Doppler Finance 负责代币化产品上线后的运营层。双方亦将验证适合受监管链上金融的隐私披露机制。', url: 'https://biz.heraldcorp.com/article/10977888' },
         { date: '2026-12-21', tag: '机构', title: '当 Canton 发声，未来随之而动', body: 'CantonNews（2026-12-21）：Joseph Razo 评论文将三项 12 月升级——经 Alpend 的 Loop Earn 机密借贷（12 月 18 日上线、12 月 23 日前符合条件的存入可分享 1 万 CC 激励）、Zenith EVM 迁至 Canton TestNet（链 ID 936486，支持 Solidity 与 Daml 原子组合）、以及 NSA 咨询 11 天后 12 月 19 日主网启用 ML-DSA-65——与扩展 CC 实用性与机构公信力相联系。文章强调后量子签名属自愿迁移且取决于钱包支持，Zenith 主网与规划中的 Solana VM 仍在前方。', url: 'https://cantonnews.org/when-canton-speaks-the-future-follows' },
         { date: '2026-12-21', tag: '生态', title: 'Canton 综述：Edel 切换后量子签名，Rapid Chain 支持二维码发票', body: 'CantonNews（2026-12-21）：Edel Finance 称在 Canton 启用后量子密钥后于 12 月 19 日为母单与每笔部分成交采用 ML-DSA-65 签名——钱包与验证者均须支持方可端到端生效。Rapid Chain 的 Rapid Canton Hub 让商户以 CC 或 USDCx 开链接或二维码发票，收据引用可对账链上支付，并可将 Canton party ID 关联至 Rapid Chain 地址。Modulo 于 12 月 18 日新增 Ember Protocol 的 eXAU、eXAG 持有与发送。Hawkrel 的 ARU 团队另提议经储备证明限制增发（铜代币测试网示例），在提交约 26 万美元量级资助请求前仍须委员会 sponsor。', url: 'https://cantonnews.org/canton-roundup-edel-switches-to-post-quantum-signing-and-rapid-chain-adds-qr-invoices' },
         { date: '2026-12-21', tag: '机构', title: 'DWS 计划在 Canton 与 Stellar 发行欧元货币市场基金份额', body: 'CantonNews（2026-12-21）：德意志资产管理公司（DWS）12 月 18 日宣布卢森堡批准 DWS Tokenized 伞形结构，旗下首只基金为 DWS Tokenized Euro Short-Term Money Market Fund——首只代币化货币市场基金拟在 Canton 与 Stellar 发行，State Street 担任数字过户代理、托管与投资人钱包运营方，目标约每份 1 欧元并可能以增发份额形式每日分配收益。符合条件的机构或在截止前同日申购赎回；核准钱包间转让仅转移份额，与兑回现金分开。基金规模、两链份额分配及是否与劳埃德分发挂钩均未披露；DWS 亦提及份额未来或可作抵押品。', url: 'https://cantonnews.org/dws-plans-to-issue-euro-money-market-fund-shares-on-canton-and-stellar' },
