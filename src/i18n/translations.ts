@@ -327,6 +327,41 @@ export const translations = {
       titlePageSuffix: ' — page {page} of {total}',
       items: [
         {
+          date: '2026-12-23',
+          tag: 'Markets',
+          title: 'Canton roundup – Edel moves its first pre-IPO sale to 2027 as Supanova passes 100 million CC in trading',
+          body: 'CantonNews (December 23, 2026): Edel postponed its first private-company token sale beyond the December 21 target while opening EDEL staking in Pre-IPO on Edel Markets for larger future allocations and lower fees—no new sale date. Supanova (Edel-owned, separate team) passed 100 million CC cumulative launchpad volume on Monday per CantonNews calculations from trading history: Sunday 96.93 million CC, Monday +5.58 million, Tuesday +5.21 million to 107.71 million CC across 188,166 trades (complete UTC days, rounded independently). Cantex opened RIZE (CarbonZero/T-RIZE governance token) spot trading; Canborsa introduced a four-league tier system for season two.',
+          url: 'https://cantonnews.org/canton-roundup-edel-moves-its-first-pre-ipo-sale-to-2027-as-supanova-passes-100-million-cc-in-trading',
+        },
+        {
+          date: '2026-12-23',
+          tag: 'Technology',
+          title: 'Canton roundup – Obsidian seeks 250,000 CC for upgrade checks as HyprEarn gets a new vote',
+          body: 'CantonNews (December 23, 2026): Obsidian Systems asked the Canton Development Fund on December 22 for an extra 250,000 CC (split with Digital Asset) to add recognised-setting lists, explanations, and date validation on Super Validator configuration forms—reducing mis-entries that delayed a CIP-0104 activity-measurement trial tied to the December 18 MainNet incident. The amendment would lift an approved locking-rules project from 9.5 million to 9.75 million CC with a two-week delivery window. Amir Latypov’s Predge applied for 600,000 CC for conditional x402-style payments with dispute deadlines. HyprEarn’s 3 million CC vault-limit proposal failed on December 20 with two of five votes and no opposition; a new 21-day ballot opened December 22 still requiring 51% of eligible voters.',
+          url: 'https://cantonnews.org/canton-roundup-obsidian-seeks-250-000-cc-for-upgrade-checks-as-hyprearn-gets-a-new-vote',
+        },
+        {
+          date: '2026-12-23',
+          tag: 'Technology',
+          title: 'Why a Canton vote disrupted rewards and delayed traffic credits on December 18',
+          body: 'CantonNews (December 23, 2026): Canton’s December 22 incident report describes a December 18 MainNet outage where a Featured App CIP-0104 configuration vote (~30 changes) exceeded PostgreSQL index limits in Splice 0.10.x—stalling reward-round and Scan applications on several Super Validators for roughly an hour while non-CC transactions continued. CantonNews timed ~17 minutes from first failure to first SV alert and ~43 minutes to first operator response; eleven SV teams coordinated a workaround before Splice 0.11’s indexing fix deploys. Validators saw mixed symptoms: late traffic credits, delayed rewards, or failed transfers.',
+          url: 'https://cantonnews.org/why-a-canton-vote-disrupted-rewards-and-delayed-traffic-credits-on-december-18',
+        },
+        {
+          date: '2026-12-23',
+          tag: 'Ecosystem',
+          title: 'Vala Wallet will close on January 31. What Canton users need to move first',
+          body: 'CantonNews (December 23, 2026): FDF Technologies’ Vala Wallet will stop relaying signed transfers on January 31, 2027, with new accounts already closed; email and Telegram support continue until February 28, 2027. Users must migrate Canton Coin and other tokens to another wallet, accept or reject open offers, and verify receipts—Vala cannot move assets because it is self-custody and holds no keys. The notice says Vala may temporarily cover outbound network fees subject to fair-use limits; Vala Points end at shutdown and are not redeemable.',
+          url: 'https://cantonnews.org/vala-wallet-will-close-on-january-31-what-canton-users-need-to-move-first',
+        },
+        {
+          date: '2026-12-23',
+          tag: 'Governance',
+          title: 'Canton committee proposes cutting Taurus and Hex Trust reward weights to zero',
+          body: 'CantonNews (December 23, 2026): After Taurus and Hex Trust notified Super Validators on December 22 that they are unlocking all locked Canton Coin, the Tokenomics Committee recommended cutting their Super Validator reward weights to zero—1.8 units for Taurus and 1.0 for Hex Trust (2.8 combined). Balances and unlock timing were not disclosed. Under CIP-0111, Super Validators vote off-chain to endorse the recommendation; if that passes, an on-chain vote within three days must reach threshold before weights change.',
+          url: 'https://cantonnews.org/canton-committee-proposes-cutting-taurus-and-hex-trust-reward-weights-to-zero',
+        },
+        {
           date: '2026-12-22',
           tag: 'Ecosystem',
           title: 'Canton weekly recap – Native USDC goes live and Temple tops $104 million in spot trading',
@@ -6277,6 +6312,11 @@ export const translations = {
       paginationNext: '下一页',
       titlePageSuffix: ' — 第 {page} / {total} 页',
       items: [
+        { date: '2026-12-23', tag: '市场', title: 'Canton 综述：Edel 首场 pre-IPO 发售延至 2027，Supanova 累计成交破 1 亿 CC', body: 'CantonNews（2026-12-23）：Edel 将原定 12 月 21 日的首场私营公司代币发售推迟至新年后，同时在 Edel Markets 的 Pre-IPO 区开放 EDEL 质押以争取更大未来配售与更低交易费——未公布新发售日。Supanova（Edel 旗下、独立团队）周一累计 launchpad 成交量突破 1 亿 CC：CantonNews 据交易历史统计完整 UTC 日——周日 9693 万 CC，周一 +558 万、周二 +521 万至 1.0771 亿 CC、共 188,166 笔（分别四舍五入）。Cantex 上线 RIZE（CarbonZero/T-RIZE 治理代币）现货；Canborsa 为第二赛季推出四联赛分级体系。', url: 'https://cantonnews.org/canton-roundup-edel-moves-its-first-pre-ipo-sale-to-2027-as-supanova-passes-100-million-cc-in-trading' },
+        { date: '2026-12-23', tag: '技术', title: 'Canton 综述：Obsidian 申请 25 万 CC 加强升级表单校验，HyprEarn 重开投票', body: 'CantonNews（2026-12-23）：Obsidian Systems 于 12 月 22 日向 Canton 发展基金申请追加 25 万 CC（与 Digital Asset 各半），为 Super Validator 配置表单增加已知设置列表、说明与日期校验，减少误填导致 CIP-0104 活动计量试运行延迟——与 12 月 18 日主网事件相关。修正案将把已批准的锁仓规则项目从 950 万提升至 975 万 CC，两周内交付。Amir Latypov 的 Predge 申请 60 万 CC 建设带争议截止的 x402 式条件支付。HyprEarn 申请 300 万 CC 分离金库经理投资选择与策略上限审批，12 月 20 日五名合格选民中仅两人投票、零反对未达 51%；12 月 22 日开启新的 21 天投票。', url: 'https://cantonnews.org/canton-roundup-obsidian-seeks-250-000-cc-for-upgrade-checks-as-hyprearn-gets-a-new-vote' },
+        { date: '2026-12-23', tag: '技术', title: '12 月 18 日 Canton 投票如何打乱奖励并延迟流量积分', body: 'CantonNews（2026-12-23）：Canton 12 月 22 日事故报告描述 12 月 18 日主网中断——约 30 项 Featured App CIP-0104 配置表决在 Splice 0.10.x 中超出 PostgreSQL 索引上限，致多 Super Validator 的奖励轮次与 Scan 应用停滞约一小时，不涉及 CC 的交易仍可处理。CantonNews 据时间线计：首次故障至首个 SV 告警约 17 分钟，至首个运营方响应约 43 分钟；11 个 SV 团队协调临时措施，待 Splice 0.11 索引修复部署。验证者症状不一：流量积分迟到、奖励延迟或转账失败。', url: 'https://cantonnews.org/why-a-canton-vote-disrupted-rewards-and-delayed-traffic-credits-on-december-18' },
+        { date: '2026-12-23', tag: '生态', title: 'Vala 钱包将于 1 月 31 日关闭：Canton 用户应先迁移什么', body: 'CantonNews（2026-12-23）：FDF Technologies 运营的 Vala 钱包将于 2027 年 1 月 31 日停止向网络中继已签名转账，新账户已关闭；邮件与 Telegram 支持延续至 2027 年 2 月 28 日。用户须将 Canton Coin 及其他代币迁至其他钱包、接受或拒绝未完成要约并核对到账——自托管模式下 Vala 不持有密钥，无法代用户转出。公告称出站网络费可能暂由 Vala 承担但有公平使用限制；Vala Points 随应用关闭作废且不可兑换。', url: 'https://cantonnews.org/vala-wallet-will-close-on-january-31-what-canton-users-need-to-move-first' },
+        { date: '2026-12-23', tag: '治理', title: 'Canton 委员会提议将 Taurus 与 Hex Trust 奖励权重降至零', body: 'CantonNews（2026-12-23）：Taurus 与 Hex Trust 于 12 月 22 日通知 Super Validator 将全部解锁已锁 Canton Coin 后，Tokenomics 委员会建议将两家 SV 奖励权重降至零——Taurus 1.8 单位、Hex Trust 1.0 单位（合计 2.8）。公告未披露余额与解锁时间。按 CIP-0111，Super Validator 先链下表决是否认可建议；通过后须在三日内发起链上投票并达阈值方生效。', url: 'https://cantonnews.org/canton-committee-proposes-cutting-taurus-and-hex-trust-reward-weights-to-zero' },
         { date: '2026-12-22', tag: '生态', title: 'Canton 周报：原生 USDC 上线，Temple 现货交易逾 1.04 亿美元', body: 'CantonNews（2026-12-22）：截至 12 月 20 日当周，Loop 钱包新增 Circle 原生 USDC，USDCx 余额保留，Loop Earn 仍列 USDCx 供 Alpend 存入，Circle Mint 付款须 USDC preapproval 与 payment ID。四家交易场所——Temple、Cantex、Rocky、Tradecraft——现货成交额 1.1544 亿美元；Temple 占 1.0411 亿（90.2%），Cantex 761 万（未计 Kora、Edel 与永续）。Supanova 成交 70,251 笔（前周 41,532 笔），名义仅 1544 万 CC（笔均 220 CC）。OneSwap 与 Cantex 宣布 Fluvia 内互换；Kora 上 trUSD 可兑 CBTC、eXAU 或 USDCx。Greywick 在 Luxxfolio 流动性支持下推出 cLTC。治理：13 名 Super Validator 于 12 月 17 日批准高盛奖励权重方案；发展基金批准至多 1500 万 CC 用于 Universal Burn 第一阶段。', url: 'https://cantonnews.org/canton-weekly-recap-native-usdc-goes-live-and-temple-tops-104-million-in-spot-trading' },
         { date: '2026-12-22', tag: '技术', title: 'Canton 综述：两笔资助申请零反对票仍因未达门槛未通过', body: 'CantonNews（2026-12-22）：Canton 发展基金 12 月 20 日关闭两笔投票，反对票为零均未达 51%——HyprEarn 申请 300 万 CC，五名合格选民中仅两人投票（40%）；C7 申请 400 万 CC 用于一年 TypeScript 开发者工具维护，无人投票。HyprEarn 提议将金库经理投资策略与提高单策略上限的审批分离，承接 Mystic Finance 10 月获批的存取接口。C7 维护三款开源工具（账本连接器、React 订阅辅助、Daml 生成绑定）并拟将一半资金与采用挂钩。两队 11 月未过的投票于 11 月 29 日重开。另：独立开发者 Ashiq Hussain Mir 提交 10 万 CC 的 Daml 授权回归测试套件，拟用 30 个用例捕捉权限意外变更，尚待基金 sponsor。', url: 'https://cantonnews.org/canton-roundup-why-two-grant-requests-fell-short-with-no-votes-against' },
         { date: '2026-12-22', tag: '机构', title: 'DSRV 与 Doppler Finance 将共建 Canton 上 RWA 发行后运营基础设施', body: 'Herald Business（2026-12-23）：韩国区块链基础设施公司 DSRV 与代币化机构 Doppler Finance 宣布在 Canton 上联合建设 RWA 能力，重心从发行延伸至发行后运营——含投资人准入、KYC/KYB、申购赎回、会计、结算、托管数据对接与监控。DSRV 提供符合机构安全与报告标准的托管与密钥管理基础设施；证券类代币与底层资产仍由持牌托管人持有，DSRV 提供技术通道。Doppler Finance 负责代币化产品上线后的运营层。双方亦将验证适合受监管链上金融的隐私披露机制。', url: 'https://biz.heraldcorp.com/article/10977888' },
